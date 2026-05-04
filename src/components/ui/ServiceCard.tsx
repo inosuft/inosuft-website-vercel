@@ -23,7 +23,7 @@ const ServiceCard: FC<IServiceCard> = ({ title, description, image, isRelative }
                             size={`text-[1.6rem] sm:text-[1.75rem] lg:text-[1.875rem]`}
                             className='mb-3 text-color-white text-center'
                         />
-                        <p className='text-base font-hostgro text-color-white xl:max-w-[400px] w-full text-center'>{description}</p>
+                        <p className='text-base font-inter text-color-white xl:max-w-[400px] w-full text-center'>{description}</p>
                     </div>
 
                     <div

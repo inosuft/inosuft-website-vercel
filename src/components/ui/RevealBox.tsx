@@ -30,8 +30,8 @@ const RevealBox = (props: IRevealBox) => {
 
                 <div className="flex items-center">
                     <h3 className="">
-                        <span className="font-clash-bold text-[16px]">{title.name} &nbsp; &nbsp;</span>
-                        <span className="font-frei-medium text-[16px]">{title.label}</span>
+                        <span className="font-interbold text-[16px]">{title.name} &nbsp; &nbsp;</span>
+                        <span className="font-intermedium text-[16px]">{title.label}</span>
                     </h3>
                     <IconButton
                         size="min-w-[1.8rem] min-h-[1.8rem]"
