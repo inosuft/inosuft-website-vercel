@@ -1,0 +1,547 @@
+'use client'
+import React, { useState } from "react"
+import { approaches, BUILDING_STARTUP, projects } from "@/_data/seed";
+import HeadingReveal from "@/components/Animations/HeadingReveal";
+import Reveal from "@/components/Animations/Reveal";
+import TitleText from "@/components/Animations/TitleText";
+import GetStartedModal from "@/components/app/GetStartedModal";
+import Button from "@/components/partials/buttons/Button";
+import Icon from "@/components/partials/icons/Icon";
+import Divider from "@/components/ui/Divider";
+import Hero from "@/components/ui/Hero";
+import ImageTextDesc from "@/components/ui/ImageTextDesc";
+import ServiceCard from "@/components/ui/ServiceCard";
+import Wrapper from "@/components/ui/Wrapper";
+import ProjectItem from "../projects/ProjectItem";
+import Whatwedo from "../Whatwedo";
+import Testimonials from "../Testimonials";
+import SuccessCard from "../SuccessCard";
+import Link from "next/link";
+import Faqs from "./Faqs";
+import MarqueLogos from "@/components/app/MarqueLogos";
+
+const NodeStreamsPage = ({ }) => {
+
+    const [show, setShow] = useState<boolean>(false);
+
+    const toggleShow = (e: any) => {
+        if (e) { e.preventDefault() }
+        setShow(!show)
+    }
+
+    return (
+        <>
+
+            {/* Banner / Services */}
+            <Wrapper>
+
+                <Hero className="relative center overflow-hidden py-0 pt-28 sm:pt-32 lg:pt-38 bg-center bg-cover bg-no-repeat" bg={{ image: '../../../images/assets/home-banner.webp' }}>
+
+                    <div className="relative z-[1] flex flex-col items-center justify-center overflow-hidden">
+
+                        <div className="mt-[1rem] min-h-[60vh] w-full space-y-[0.5rem] py-8 sm:py-12">
+
+                            <HeadingReveal text="Innovation And " className="mx-auto w-full max-w-[550px] text-center font-freibold text-[2rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
+                            <HeadingReveal text="Digital Experiences" className="mx-auto w-full max-w-[750px] text-center font-freibold text-[1.3rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
+
+                            <Reveal delay={0.8} id="subcap" className="mx-auto my-8 w-full max-w-3xl px-2 sm:my-10">
+                                <p className="text-center font-hostgro sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">We’re a strategic technology company crafting & innovating valuable digital solutions to help businesses grow.</p>
+                            </Reveal>
+
+                            <Reveal delay={1} className="text-center mb-12">
+
+                                <Button
+                                    type="primary"
+                                    semantic="blue"
+                                    size="lg"
+                                    block={false}
+                                    loading={false}
+                                    className="form-button md:min-w-[180px] min-w-[270px] text-white"
+                                    text={{
+                                        label: `Reach Out`,
+                                        size: 14,
+                                        weight: 'bold'
+                                    }}
+                                    url=""
+                                    onClick={(e) => { toggleShow(e) }}
+                                />
+
+                            </Reveal>
+
+                            <Divider show={false} padding={{ enable: true, top: 'pt-[1rem]', bottom: 'pb-[1rem]' }} />
+
+                            <div className="mb-12 grid grid-cols-1 gap-6 text-center md:grid-cols-2 xl:grid-cols-3 xl:gap-x-[2rem]">
+
+                                <ServiceCard title="Design" description="Human centered. Business-aware. Impacted-focused" image="../.../../images/assets/bg@design.webp" isRelative />
+                                <ServiceCard title="Software" description="Built to scale. Engineered to perform" image="../../../images/assets/bg@software.webp" />
+                                <ServiceCard title="Consulting" description="Bridging the gap between raw ideas and a scalable profuct" image="../.../../images/assets/bg@design.webp" isRelative />
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </Hero>
+
+            </Wrapper>
+
+            {/* Analytics */}
+            <section className="flex xl:min-h-[80vh] lg:min-h-[60vh] flex-col items-center justify-center gap-12 bg-center bg-cover bg-no-repeat py-16 sm:gap-16" style={{ backgroundImage: `url("../../../images/assets/logos-bg.webp")` }}>
+
+                <Wrapper both>
+
+                    <div className="w-full">
+
+                        <div className="mb-12 w-full max-w-4xl">
+
+                            <TitleText
+                                text="Inosuft is a full-service digital powerhouse, building scalable infrastructures for tomorrow leaders"
+                                fontWeight="hostgro-bold" size='text-[1.3rem] sm:text-[2rem] lg:text-[2.2rem] md:text-left text-center'
+                            />
+
+                        </div>
+
+                        <div className="full-service grid grid-cols-1 gap-8 text-center sm:grid-cols-2 xl:grid-cols-4 xl:text-left">
+
+                            <div className="relative px-4 xl:pe-[3rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-12 xl:after:w-px xl:after:-translate-y-1/2 xl:after:bg-white/50 xl:last:after:hidden">
+                                <TitleText
+                                    text="98%"
+                                    fontWeight="hostgro-bold" size='text-[2.2rem]'
+                                />
+                                <p className="text-center font-hostgro sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Customer satisfaction rate </p>
+
+                            </div>
+
+                            <div className="relative px-4 xl:pe-[3rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-12 xl:after:w-px xl:after:-translate-y-1/2 xl:after:bg-white/50 xl:last:after:hidden">
+                                <TitleText
+                                    text="98%"
+                                    fontWeight="hostgro-bold" size='text-[2.2rem]'
+                                />
+                                <p className="text-center font-hostgro sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Boost in conversions after redesign </p>
+
+                            </div>
+
+                            <div className="relative px-4 xl:pe-[3rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-12 xl:after:w-px xl:after:-translate-y-1/2 xl:after:bg-white/50 xl:last:after:hidden">
+                                <TitleText
+                                    text="98%"
+                                    fontWeight="hostgro-bold" size='text-[2.2rem]'
+                                />
+                                <p className="text-center font-hostgro sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Years of business experience</p>
+
+                            </div>
+
+                            <div className="relative px-4 xl:pe-[3rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-12 xl:after:w-px xl:after:-translate-y-1/2 xl:after:bg-white/50 xl:last:after:hidden">
+                                <TitleText
+                                    text="98%"
+                                    fontWeight="hostgro-bold" size='text-[2.2rem]'
+                                />
+                                <p className="text-center font-hostgro sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Execution rate</p>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </Wrapper>
+
+                <MarqueLogos />
+
+            </section>
+
+            {/* Processes */}
+            <section className="w-full bg-[#0A0E22] pb-[6rem] pt-[5rem] sm:pb-[8rem] sm:pt-[6rem] lg:pb-[10rem]">
+
+                <Wrapper both>
+
+                    <div className="mb-12 w-full max-w-4xl">
+
+                        <TitleText
+                            text="Building a startup is hard, but finding the right partner shouldn't be"
+                            fontWeight="interbold" size='text-[1.3rem] sm:text-[1.8rem] lg:text-[2rem]'
+                        />
+
+                    </div>
+
+                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[1rem]', bottom: 'md:pb-[1rem]' }} />
+
+                    <div className="flex flex-col gap-8  sm:gap-10 lg:gap-14">
+                        {BUILDING_STARTUP.map((item, index) => (
+                            <div key={`${item.title}-${index}`} >
+                                <div className="w-full flex items-center">
+                                    <div className="flex h-auto w-full flex-col items-start justify-between gap-8 rounded-[24px] bg-cover bg-center bg-no-repeat p-6 sm:p-8 lg:h-[494px] lg:flex-row lg:items-center lg:gap-12 lg:p-11" style={{ backgroundImage: `url('${item.bg}')` }}>
+                                        <div className="flex flex-col gap-5 max-w-[520px]">
+                                            <h3 className="font-hostgro-bold text-[1.3rem] md:text-[2.2rem] text-white leading-tight">{item.title}</h3>
+                                            <p className="font-hostgro text-base md:text-lg text-white/70"> {item.description} </p>
+                                            <div>
+                                                <Button
+                                                    type="primary"
+                                                    semantic="blue"
+                                                    size="lg"
+                                                    block={false}
+                                                    loading={false}
+                                                    className="form-button md:min-w-[180px] min-w-full"
+                                                    text={{
+                                                        label: `Reach Out`,
+                                                        size: 14,
+                                                        weight: 'bold'
+                                                    }}
+                                                    url=""
+                                                    onClick={(e) => { toggleShow(e) }}
+                                                />
+                                            </div>
+                                        </div>
+
+                                        <div
+                                            className="flex h-[280px] w-full items-center justify-center rounded-[10px] bg-cover bg-center bg-no-repeat sm:h-[340px] lg:h-[425px]"
+                                            style={{ backgroundImage: `url('${item.img}')` }}
+                                        ></div>
+                                    </div>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                  
+
+                </Wrapper>
+
+            </section>
+
+            {/* Our Approach */}
+            <section className="flex xl:min-h-screen items-center bg-center bg-cover bg-no-repeat" style={{ backgroundImage: `url("../../../images/assets/bg@approach.webp")` }}>
+
+                <Wrapper both>
+
+                    <div className="grid grid-cols-1 gap-8 pb-[3rem] pt-[5rem] lg:grid-cols-3 lg:pt-[7rem] lg:pb-[10rem]">
+
+                        <div className="hidden lg:block"></div>
+                        <div className="flex flex-col gap-y-[2rem] lg:col-span-2 lg:gap-y-[3rem]">
+
+                            <div className="space-y-[1rem]">
+
+                                <TitleText
+                                    text="Here’s what we offer when you work with us"
+                                    fontWeight="hostgro-xbold" size='text-[1.3rem] sm:text-[2.6rem] lg:text-[3.1rem]'
+                                    className="w-full max-w-3xl"
+                                />
+
+                            </div>
+
+                            <div className="grid grid-cols-1 gap-[1.5rem] md:grid-cols-2 md:gap-x-[2rem] md:gap-y-[2rem] lg:gap-x-[4rem] lg:gap-y-[3rem]">
+
+                                {
+                                    approaches.map((item, index) => (
+
+                                        <ImageTextDesc
+                                            key={index + item.title}
+                                            title={item.title}
+                                            desc={item.desc}
+                                            imageBg={{ color: 'bg-[#222D55]/80' }}
+                                            image={{ src: item.icon, alt: item.icon }}
+                                        />
+
+                                    ))
+                                }
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </Wrapper>
+
+            </section>
+
+            {/* Projects */}
+            <section className="w-full bg-[#0A0E22] md:py-20 py-8">
+
+                <Wrapper both>
+
+                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[3rem] pt-[1rem]', bottom: 'md:pb-[3rem] pb-[1rem]' }} />
+
+                    <div className="mb-12 ">
+
+                        <TitleText
+                            text="Discover how we're driving change through innovative projects, strong partnerships, and measurable outcomes"
+                            fontWeight="interbold" size='text-[1.3rem] sm:text-[2rem] lg:text-[2.2rem]' className=""
+                        />
+
+                    </div>
+
+                    <div className="grid grid-cols-1 gap-y-10 lg:grid-cols-2 lg:gap-x-8 lg:gap-y-16 xl:gap-x-12">
+
+                        {
+                            projects.map((item, index) => (
+                                <div key={index + item.title} className={`${(index + 1) % 2 === 0 ? 'lg:mt-16' : ''}`}>
+                                    <ProjectItem
+                                        image={item.image}
+                                        title={item.title}
+                                        stacks={item.stacks}
+                                        type={item.type}
+                                        timeline={item.timeline}
+                                        href={item.href}
+                                    />
+                                </div>
+                            ))
+                        }
+
+                    </div>
+
+                    <Divider show={false} padding={{ enable: true, top: 'pt-[2rem]', bottom: 'pb-[2rem]' }} />
+
+                    <div className="flex justify-center">
+
+                        <Button
+                            type="primary"
+                            semantic="blue"
+                            size="lg"
+                            block={false}
+                            loading={false}
+                            className="form-button min-w-[210px] text-white mx-auto"
+                            text={{
+                                label: `Reach Out`,
+                                size: 14,
+                                weight: 'bold'
+                            }}
+                            url=""
+                            onClick={(e) => { toggleShow(e) }}
+                        />
+
+                    </div>
+
+                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[1rem]', bottom: 'md:pb-[1rem]' }} />
+
+                </Wrapper>
+
+            </section>
+
+            {/* What to expect */}
+            <section className="min-h-screen bg-center bg-cover bg-no-repeat pb-[5rem] pt-[5rem] sm:pb-[6rem] sm:pt-[6rem] lg:pb-[7rem]" style={{ backgroundImage: `url("../../../images/assets/bg@what.webp")` }}>
+
+                <Whatwedo />
+
+                <Divider show={false} padding={{ enable: true, top: 'pt-[3rem]', bottom: 'pb-[3rem]' }} />
+
+                <div className="flex flex-col items-center justify-center gap-5 px-5 text-center sm:flex-row sm:gap-x-[3rem]">
+
+                    <h3 className="text-center font-frei-bold sm:text-[15px] md:text-[1.45rem] text-color-white">What to expect?</h3>
+
+                    <Button
+                        type="primary"
+                        semantic="blue"
+                        size="lg"
+                        block={false}
+                        loading={false}
+                        className="form-button min-w-[160px] text-white rounded-[0.4rem]"
+                        text={{
+                            label: `Learn More`,
+                            size: 14,
+                            weight: 'bold'
+                        }}
+                        url=""
+                        onClick={(e) => { toggleShow(e) }}
+                    />
+
+                </div>
+
+            </section>
+
+            {/* What clients say */}
+            <section className="min-h-screen bg-[#0A0E22] pb-[6rem] pt-[5rem] sm:pb-[8rem] sm:pt-[6rem] lg:pb-[10rem]">
+
+                <div className="flex flex-col gap-y-[3.5rem]">
+
+                    <div className="mx-auto mb-12 flex flex-col items-center space-y-[1.5rem] px-5 text-center">
+
+                        <TitleText
+                            text="We believe in getting the details right, keeping our promises, and always going the extra mile. It’s how we work and why our clients trust us."
+                            fontWeight="hostgro-medium" size='text-[1rem] sm:text-[1.08rem] lg:text-[1.16rem]'
+                            className="w-full max-w-4xl"
+                        />
+
+                    </div>
+
+                </div>
+
+                <Testimonials />
+            </section>
+
+            {/* Our Team */}
+            <section className="xl:min-h-screen bg-[#0A0E22] pb-[5rem] pt-[5rem] sm:pb-[6rem] sm:pt-[6rem]">
+
+                <Wrapper both>
+
+                    <div className="flex flex-col gap-y-[3.5rem]">
+
+                    <div className="mx-auto mb-12 flex flex-col items-center space-y-[1.5rem] text-center">
+
+                            <TitleText
+                                text="A Dedicated Team Of Professionals"
+                            fontWeight="hostgro-xbold" size='text-[2rem] sm:text-[2.2rem] lg:text-[2.5rem]'
+                            className="w-full max-w-3xl"
+                        />
+
+                    </div>
+
+                        <div className="full-service grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-4">
+
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:pe-[2rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
+                                    <Icon type="feather" name="check" />
+                                </div>
+                                <TitleText
+                                    text="Results driven"
+                                    fontWeight="hostgro-bold" size='text-[1.25rem]'
+                                />
+
+                                <p className="text-center font-hostgro-light sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">We don't just build; we deliver measurable impact. Every design and line of code aligns with your strategic objectives, driving tangible growth and success. </p>
+
+                            </div>
+
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
+                                    <Icon type="feather" name="check" />
+                                </div>
+                                <TitleText
+                                    text="Experienced Talent"
+                                    fontWeight="hostgro-bold" size='text-[1.25rem]'
+                                />
+
+                                <p className="text-center font-hostgro-light sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Our in-house team combines 10+ years of battle-tested UX/UI architects, software engineers, and a strategic consulting arm.</p>
+
+                            </div>
+
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
+                                    <Icon type="feather" name="check" />
+                                </div>
+                                <TitleText
+                                    text="QUALITY ASSURANCE"
+                                    fontWeight="hostgro-bold" size='text-[1.25rem]'
+                                />
+
+                                <p className="text-center font-hostgro-light sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Pixel-perfect execution is our standard. Rigorous testing and adherence to the highest industry benchmarks. </p>
+
+                            </div>
+
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
+                                    <Icon type="feather" name="check" />
+                                </div>
+                                <TitleText
+                                    text="Post-Launch Support "
+                                    fontWeight="hostgro-bold" size='text-[1.25rem]'
+                                />
+
+                                <p className="text-center font-hostgro-light sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Our partnership extends beyond launch. We provide responsive, comprehensive aftercare, ensuring your product continues. </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </Wrapper>
+
+            </section>
+
+            {/* Why choose */}
+            <section className="w-full bg-[#0A0E22] py-16 sm:py-20">
+
+                <Wrapper both>
+
+                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[3rem] pt-[1rem]', bottom: 'md:pb-[3rem] pb-[1rem]' }} />
+
+                    <div className="mb-12 w-full max-w-4xl space-y-[2rem]">
+
+                        <TitleText
+                            text="Your success is our priority"
+                            fontWeight="hostgro-bold" size='text-[1.8rem] sm:text-[2rem] lg:text-[2.2rem]'
+                        />
+
+                    </div>
+
+                    <div className="grid grid-cols-1 gap-y-[2rem] md:grid-cols-2 md:gap-x-[2rem] md:justify-between lg:gap-y-[4rem]">
+
+                        {
+                            projects.map((item, index) => (
+                                <SuccessCard
+                                    key={index + item.title}
+                                    image="../../../images/assets/bg@success.webp"
+                                    title="Implementation that meets regulation"
+                                    desc="HIPAA- and GDPR-certified expertise for Healthcare and beyond."
+                                    note="Since 2019, we’ve gained HIPAA and GDPR certifications and industry recognition, delivering hundreds of products in Healthcare, SaaS, FinTech, and EdTech — where compliance and UX go hand in hand."
+                                />
+                            ))
+                        }
+
+                    </div>
+
+                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[2rem]', bottom: 'md:pb-[2rem]' }} />
+
+                </Wrapper>
+
+            </section>
+
+            {/* Let's build */}
+            <section className='section min-h-[520px] bg-center bg-cover bg-no-repeat px-5 py-16 sm:min-h-[592px]' style={{ backgroundImage: `url("../../../images/assets/bg@work.webp")` }}>
+
+                <div className='flex h-full flex-col items-center justify-center space-y-[2rem] sm:space-y-[3.5rem]'>
+
+                    <div className=''>
+                        <div className='mx-auto w-full max-w-[600px] space-y-[1.5rem] text-center sm:space-y-[2.5rem]'>
+                            <h2 className='font-interxbold text-[2rem] leading-tight text-color-white sm:text-[2.5rem] lg:text-[3.125rem]'>Let’s help build your next product or solution</h2>
+                            <p className='font-frei text-base text-color-white sm:text-lg'>With our expertise and competence, we’re confident that, working with us, your next product / solution will see the light of day.</p>
+                        </div>
+                    </div>
+
+                    <div className='flex flex-col items-center justify-center gap-5 sm:flex-row sm:gap-x-[2.5rem]'>
+
+                        <Button
+                            type="primary"
+                            semantic="blue"
+                            size="lg"
+                            block={false}
+                            loading={false}
+                            className="form-button min-w-[210px] text-white mx-auto"
+                            text={{
+                                label: `Contact Us`,
+                                size: 14,
+                                weight: 'bold'
+                            }}
+                            url=""
+                            onClick={(e) => { toggleShow(e) }}
+                        />
+                        <div className="flex justify-center items-center gap-5 w-full">
+                            <Link href="" className='relative text-[#9EA6ED] font-freixbold text-[1.09rem]'>
+                                <span className='font-freibold text-[1.09rem]'>More Works</span>
+                                <Icon type='feather' name='arrow-right' size={18} className="absolute top-[2px] ml-2" />
+                            </Link>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            {/* Faqs */}
+            <section>
+                <Faqs />
+            </section>
+
+
+            <GetStartedModal
+                show={show}
+                flattened={true}
+                title={`Verification`}
+                closeModal={toggleShow}
+                size="xxlg"
+            />
+        </>
+    )
+};
+
+export default NodeStreamsPage;

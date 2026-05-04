@@ -1,0 +1,12 @@
+export type IconFamilyType = 'polio' | 'fa' | 'feather';
+export type FontWeightType = 100 | 'thin' | 200 | 'xlight' | 300 | 'light' | 400 | 'regular' | 500 | 'medium' | 600 | 'semibold' | 700 | 'bold' | 800 | 'xbold' | 900 | 'black' | 'heavy'; 
+export type LoadingType = 'default' | 'resource' | 'loader'
+export type RefineType = 'default' | 'search' | 'filter';
+export type ResourceType = 'app'
+export type SizeType = 'xmini' | 'mini' | 'xxsm' | 'xsm' | 'sm' | 'rg' | 'default' | 'md' | 'lg' | 'xlg' | 'xxlg' | 'lgr';
+export type ButtonType = 'primary' | 'secondary' | 'ghost' | 'icon' | 'link' | 'gradient'
+export type SemanticType = 'normal' | 'default' | 'blue' | 'info' | 'yellow' | 'warning' | 'orange' | 'warning-2' | 'green' | 'success' | 'red' | 'error' | 'purple' | 'ongoing' | 'pink';
+export type DisabledType = 'default' | 'blind' | 'light' | 'visible';
+export type FlexReverseType = 'row' | 'column' | 'default' | 'wrap';
+export type FormatDateType = 'basic' | 'datetime' | 'datetime-slash' | 'datetime-separated' | 'separated' | 'localtime' | 'slashed'
+export type PositionType = 'default' | 'top' | 'top-left' | 'top-right' | 'top-center' | 'bottom' | 'bottom-left' | 'bottom-right' | 'bottom-center' | 'left' | 'right'
