@@ -76,6 +76,13 @@ export const projects = [
     { image: '../../../images/assets/bg@pacitude.webp', title: 'Pacitude Web App – an award winning Edtech growth platform', stacks: "Next.js, TypeScript, React Redux", timeline: "6 months", type: 'Web App', href: '/projects/pacitude' },
 ]
 
+export const successStories = [
+    { tag: 'Implementation that meets regulation', title: 'HIPAA- and GDPR-certified expertise for Healthcare and beyond.', desc: "Since 2019, we’ve gained HIPAA and GDPR certifications and industry recognition, delivering hundreds of products in Healthcare, SaaS, FinTech, and EdTech — where compliance and UX go hand in hand." },
+    { tag: 'Design that lasts beyond trends', title: 'We don’t chase fads. We build digital products that stay relevant.', desc: 'Our work looks sharp today and stays usable tomorrow — designed around long-term value, not short-term gimmicks. Scalable systems, brand consistency, and smart UX that grows with your product.'},
+    { tag: 'Design that’s developer-ready', title: 'We design for implementation, not handoff.', desc: "Every component is built with devs in mind: design tokens, accessibility, reusability, and real-world constraints. We collaborate with your team, reuse existing elements, and stay involved until everything’s live." },
+    { tag: 'Local presence. Global delivery', title: 'Work directly with the doers — not a chain of account managers.', desc: "Collaborate with UX strategists in North America, while our senior design and development teams in Europe deliver fast, consistent results. We integrate into your tools and workflow, working as part of your team — from a single embedded designer to a full product squad."},
+]
+
 export const testimonials = [
     { avatar: '../../../images/assets/img@person-1.webp', name: 'Jen Rea', company: "TerraSwitching Company ", testimonial: "The Inosuft team were fantastic to work with. Their passion and skill shines through in each interaction and their dedication to our project ensured that the final product went beyond expectation. We are delighted with our new website and the feedback from our customers has been brilliant!" },
     { avatar: '../../../images/assets/img@person-1.webp', name: 'Collins Igwe', company: "Vacepay Technologies Limited", testimonial: "“Inosuft deliver visionary design, technical competence, SEO expertise and excellent project management to create best of breed websites. A dedicated team of professionals that we would wholeheartedly recommend." },

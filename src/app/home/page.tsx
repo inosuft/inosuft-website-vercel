@@ -1,6 +1,6 @@
 'use client'
 import React, { useState } from "react"
-import { approaches, BUILDING_STARTUP, projects } from "@/_data/seed";
+import { approaches, BUILDING_STARTUP, projects, successStories } from "@/_data/seed";
 import HeadingReveal from "@/components/Animations/HeadingReveal";
 import Reveal from "@/components/Animations/Reveal";
 import TitleText from "@/components/Animations/TitleText";
@@ -368,7 +368,7 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* Our Team */}
-            <section className="xl:min-h-screen bg-[#0A0E22] pb-[5rem] pt-[5rem] sm:pb-[6rem] sm:pt-[6rem]">
+            <section className="xl:min-h-[70vh] bg-[#0A0E22] pb-[5rem] pt-[5rem] sm:pb-[6rem] sm:pt-[6rem]">
 
                 <Wrapper both>
 
@@ -465,13 +465,13 @@ const NodeStreamsPage = ({ }) => {
                     <div className="grid grid-cols-1 gap-y-[2rem] md:grid-cols-2 md:gap-x-[2rem] md:justify-between lg:gap-y-[4rem]">
 
                         {
-                            projects.map((item, index) => (
+                            successStories.map((item, index) => (
                                 <SuccessCard
                                     key={index + item.title}
                                     image="../../../images/assets/bg@success.webp"
-                                    title="Implementation that meets regulation"
-                                    desc="HIPAA- and GDPR-certified expertise for Healthcare and beyond."
-                                    note="Since 2019, we’ve gained HIPAA and GDPR certifications and industry recognition, delivering hundreds of products in Healthcare, SaaS, FinTech, and EdTech — where compliance and UX go hand in hand."
+                                    tag={item.tag}
+                                    title={item.title}
+                                    desc={item.desc}
                                 />
                             ))
                         }
