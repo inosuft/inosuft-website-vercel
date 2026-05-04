@@ -41,11 +41,11 @@ const NodeStreamsPage = ({ }) => {
 
                         <div className="mt-[1rem] min-h-[60vh] w-full space-y-[0.5rem] py-8 sm:py-12">
 
-                            <HeadingReveal text="Innovation And " className="mx-auto w-full max-w-[550px] text-center font-freibold text-[2rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
-                            <HeadingReveal text="Digital Experiences" className="mx-auto w-full max-w-[750px] text-center font-freibold text-[1.3rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
+                            <HeadingReveal text="Innovation And " className="mx-auto w-full max-w-[550px] text-center font-freibold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
+                            <HeadingReveal text="Digital Experiences" className="mx-auto w-full max-w-[750px] text-center font-freibold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
 
                             <Reveal delay={0.8} id="subcap" className="mx-auto my-8 w-full max-w-3xl px-2 sm:my-10">
-                                <p className="text-center font-hostgro sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">We’re a strategic technology company crafting & innovating valuable digital solutions to help businesses grow.</p>
+                                <p className="text-center font-inter sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">We’re a strategic technology company crafting & innovating valuable digital solutions to help businesses grow.</p>
                             </Reveal>
 
                             <Reveal delay={1} className="text-center mb-12">
@@ -70,7 +70,7 @@ const NodeStreamsPage = ({ }) => {
 
                             <Divider show={false} padding={{ enable: true, top: 'pt-[1rem]', bottom: 'pb-[1rem]' }} />
 
-                            <div className="mb-12 grid grid-cols-1 gap-6 text-center md:grid-cols-2 xl:grid-cols-3 xl:gap-x-[2rem]">
+                            <div className="mb-12 grid grid-cols-1 gap-6 text-center md:grid-cols-1 xl:grid-cols-3 xl:gap-x-[2rem]">
 
                                 <ServiceCard title="Design" description="Human centered. Business-aware. Impacted-focused" image="../.../../images/assets/bg@design.webp" isRelative />
                                 <ServiceCard title="Software" description="Built to scale. Engineered to perform" image="../../../images/assets/bg@software.webp" />
@@ -97,46 +97,46 @@ const NodeStreamsPage = ({ }) => {
 
                             <TitleText
                                 text="Inosuft is a full-service digital powerhouse, building scalable infrastructures for tomorrow leaders"
-                                fontWeight="hostgro-bold" size='text-[1.3rem] sm:text-[2rem] lg:text-[2.2rem] md:text-left text-center'
+                                fontWeight="interbold" size='text-[1.3rem] sm:text-[2rem] lg:text-[2.2rem] md:text-left text-center'
                             />
 
                         </div>
 
                         <div className="full-service grid grid-cols-1 gap-8 text-center sm:grid-cols-2 xl:grid-cols-4 xl:text-left">
 
-                            <div className="relative px-4 xl:pe-[3rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-12 xl:after:w-px xl:after:-translate-y-1/2 xl:after:bg-white/50 xl:last:after:hidden">
+                            <div className="relative pe-12 xl:pe-[3rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-12 xl:after:w-px xl:after:-translate-y-1/2 xl:after:bg-white/50 xl:last:after:hidden">
                                 <TitleText
                                     text="98%"
-                                    fontWeight="hostgro-bold" size='text-[2.2rem]'
+                                    fontWeight="interbold" size='text-[2.2rem]'
                                 />
-                                <p className="text-center font-hostgro sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Customer satisfaction rate </p>
+                                <p className="font-inter sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Customer satisfaction rate </p>
 
                             </div>
 
                             <div className="relative px-4 xl:pe-[3rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-12 xl:after:w-px xl:after:-translate-y-1/2 xl:after:bg-white/50 xl:last:after:hidden">
                                 <TitleText
                                     text="98%"
-                                    fontWeight="hostgro-bold" size='text-[2.2rem]'
+                                    fontWeight="interbold" size='text-[2.2rem]'
                                 />
-                                <p className="text-center font-hostgro sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Boost in conversions after redesign </p>
+                                <p className="font-inter sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Redesign conversion </p>
 
                             </div>
 
                             <div className="relative px-4 xl:pe-[3rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-12 xl:after:w-px xl:after:-translate-y-1/2 xl:after:bg-white/50 xl:last:after:hidden">
                                 <TitleText
                                     text="98%"
-                                    fontWeight="hostgro-bold" size='text-[2.2rem]'
+                                    fontWeight="interbold" size='text-[2.2rem]'
                                 />
-                                <p className="text-center font-hostgro sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Years of business experience</p>
+                                <p className="font-inter sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Business experience</p>
 
                             </div>
 
                             <div className="relative px-4 xl:pe-[3rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-12 xl:after:w-px xl:after:-translate-y-1/2 xl:after:bg-white/50 xl:last:after:hidden">
                                 <TitleText
                                     text="98%"
-                                    fontWeight="hostgro-bold" size='text-[2.2rem]'
+                                    fontWeight="interbold" size='text-[2.2rem]'
                                 />
-                                <p className="text-center font-hostgro sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Execution rate</p>
+                                <p className="font-inter sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">Execution rate</p>
 
                             </div>
 
@@ -171,8 +171,8 @@ const NodeStreamsPage = ({ }) => {
                                 <div className="w-full flex items-center">
                                     <div className="flex h-auto w-full flex-col items-start justify-between gap-8 rounded-[24px] bg-cover bg-center bg-no-repeat p-6 sm:p-8 lg:h-[494px] lg:flex-row lg:items-center lg:gap-12 lg:p-11" style={{ backgroundImage: `url('${item.bg}')` }}>
                                         <div className="flex flex-col gap-5 max-w-[520px]">
-                                            <h3 className="font-hostgro-bold text-[1.3rem] md:text-[2.2rem] text-white leading-tight">{item.title}</h3>
-                                            <p className="font-hostgro text-base md:text-lg text-white/70"> {item.description} </p>
+                                            <h3 className="font-interbold text-[1.3rem] md:text-[2.2rem] text-white leading-tight">{item.title}</h3>
+                                            <p className="font-inter text-base md:text-lg text-white/70"> {item.description} </p>
                                             <div>
                                                 <Button
                                                     type="primary"
@@ -221,7 +221,7 @@ const NodeStreamsPage = ({ }) => {
 
                                 <TitleText
                                     text="Here’s what we offer when you work with us"
-                                    fontWeight="hostgro-xbold" size='text-[1.3rem] sm:text-[2.6rem] lg:text-[3.1rem]'
+                                    fontWeight="interxbold" size='text-[1.3rem] sm:text-[2.6rem] lg:text-[3.1rem]'
                                     className="w-full max-w-3xl"
                                 />
 
@@ -356,7 +356,7 @@ const NodeStreamsPage = ({ }) => {
 
                         <TitleText
                             text="We believe in getting the details right, keeping our promises, and always going the extra mile. It’s how we work and why our clients trust us."
-                            fontWeight="hostgro-medium" size='text-[1rem] sm:text-[1.08rem] lg:text-[1.16rem]'
+                            fontWeight="intermedium" size='text-[1rem] sm:text-[1.08rem] lg:text-[1.16rem]'
                             className="w-full max-w-4xl"
                         />
 
@@ -378,7 +378,7 @@ const NodeStreamsPage = ({ }) => {
 
                             <TitleText
                                 text="A Dedicated Team Of Professionals"
-                            fontWeight="hostgro-xbold" size='text-[2rem] sm:text-[2.2rem] lg:text-[2.5rem]'
+                            fontWeight="interxbold" size='text-[2rem] sm:text-[2.2rem] lg:text-[2.5rem]'
                             className="w-full max-w-3xl"
                         />
 
@@ -392,10 +392,10 @@ const NodeStreamsPage = ({ }) => {
                                 </div>
                                 <TitleText
                                     text="Results driven"
-                                    fontWeight="hostgro-bold" size='text-[1.25rem]'
+                                    fontWeight="interbold" size='text-[1.25rem]'
                                 />
 
-                                <p className="text-center font-hostgro-light sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">We don't just build; we deliver measurable impact. Every design and line of code aligns with your strategic objectives, driving tangible growth and success. </p>
+                                <p className="text-center font-interlight sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">We don't just build; we deliver measurable impact. Every design and line of code aligns with your strategic objectives, driving tangible growth and success. </p>
 
                             </div>
 
@@ -405,10 +405,10 @@ const NodeStreamsPage = ({ }) => {
                                 </div>
                                 <TitleText
                                     text="Experienced Talent"
-                                    fontWeight="hostgro-bold" size='text-[1.25rem]'
+                                    fontWeight="interbold" size='text-[1.25rem]'
                                 />
 
-                                <p className="text-center font-hostgro-light sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Our in-house team combines 10+ years of battle-tested UX/UI architects, software engineers, and a strategic consulting arm.</p>
+                                <p className="text-center font-interlight sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Our in-house team combines 10+ years of battle-tested UX/UI architects, software engineers, and a strategic consulting arm.</p>
 
                             </div>
 
@@ -418,10 +418,10 @@ const NodeStreamsPage = ({ }) => {
                                 </div>
                                 <TitleText
                                     text="QUALITY ASSURANCE"
-                                    fontWeight="hostgro-bold" size='text-[1.25rem]'
+                                    fontWeight="interbold" size='text-[1.25rem]'
                                 />
 
-                                <p className="text-center font-hostgro-light sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Pixel-perfect execution is our standard. Rigorous testing and adherence to the highest industry benchmarks. </p>
+                                <p className="text-center font-interlight sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Pixel-perfect execution is our standard. Rigorous testing and adherence to the highest industry benchmarks. </p>
 
                             </div>
 
@@ -431,10 +431,10 @@ const NodeStreamsPage = ({ }) => {
                                 </div>
                                 <TitleText
                                     text="Post-Launch Support "
-                                    fontWeight="hostgro-bold" size='text-[1.25rem]'
+                                    fontWeight="interbold" size='text-[1.25rem]'
                                 />
 
-                                <p className="text-center font-hostgro-light sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Our partnership extends beyond launch. We provide responsive, comprehensive aftercare, ensuring your product continues. </p>
+                                <p className="text-center font-interlight sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Our partnership extends beyond launch. We provide responsive, comprehensive aftercare, ensuring your product continues. </p>
 
                             </div>
 
@@ -457,7 +457,7 @@ const NodeStreamsPage = ({ }) => {
 
                         <TitleText
                             text="Your success is our priority"
-                            fontWeight="hostgro-bold" size='text-[1.8rem] sm:text-[2rem] lg:text-[2.2rem]'
+                            fontWeight="interbold" size='text-[1.8rem] sm:text-[2rem] lg:text-[2.2rem]'
                         />
 
                     </div>

@@ -24,7 +24,7 @@ const FaqItem: FC<IFaqItem> = ({ question, answer }) => {
 
             <div className="flex flex-col">
                 <div className="flex justify-between items-center mb-4 cursor-pointer" onClick={toggleShow}>
-                    <TitleText text={question} fontWeight='intersemibold' size='text-[1.25rem]' />
+                    <TitleText text={question} fontWeight='intersemibold' size='text-base md:text-[1.25rem]' />
                     <motion.div
                         animate={{ rotate: show ? 180 : 0 }}
                         transition={{ duration: 0.2 }}

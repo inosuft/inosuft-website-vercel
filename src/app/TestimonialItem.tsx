@@ -13,7 +13,7 @@ const TestimonialItem:FC<IProjectItem> = ({testimonial, name, company, avatar}) 
     return (
         <>
 
-            <div className="relative min-h-[320px] rounded-[1.314rem] bg-[#101636] px-5 py-6 sm:min-h-[353.49px] sm:px-8 sm:py-8">
+            <div className="relative rounded-[1.314rem] bg-[#101636] px-5 py-6 sm:px-8 sm:py-8">
 
                 <div className="mx-auto flex min-h-full flex-col justify-between gap-y-4">
 
@@ -23,7 +23,7 @@ const TestimonialItem:FC<IProjectItem> = ({testimonial, name, company, avatar}) 
 
                     </div>
 
-                    <Divider show={false} padding={{ enable: true, top: 'pt-[1rem]', bottom: 'pb-[1rem]' }} />
+                    <Divider show={false} padding={{ enable: true, top: 'xl:pt-[1rem]', bottom: 'xl:pb-[1rem]' }} />
 
                     <div className="flex items-center gap-4 sm:gap-5">
 

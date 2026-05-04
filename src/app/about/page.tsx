@@ -27,7 +27,7 @@ const page = () => {
                 <Wrapper both>
                     <div className="pb-[5rem] pt-[10rem]">
                         <div className='mx-auto w-full max-w-4xl space-y-[1.5rem] text-center'>
-                            <TitleText text='Innovation at the core of human-centered solutions' size='text-[1.8rem] sm:text-[3rem] lg:text-[3.75rem]' fontWeight='interbold' className='leading-tight' />
+                            <TitleText text='Innovation at the core of human-centered solutions' size='text-[1.7rem] sm:text-[3rem] lg:text-[3.75rem]' fontWeight='interbold' className='leading-tight' />
                             <p className='mx-auto w-full max-w-3xl font-frei text-[1rem] text-white/90 sm:text-[1.1rem] lg:text-[1.25rem]'>We’re a strategic technology company crafting & innovating valuable digital solutions to help businesses grow.</p>
                             <Divider show={false} padding={{ enable: true, top: 'md:pt-[0.7rem]', bottom: 'md:pb-[0.7rem]' }} />
                             <div>
