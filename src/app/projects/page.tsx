@@ -20,7 +20,7 @@ const ProjectsPage = () => {
 
           <div className="mb-12 w-full max-w-4xl space-y-[2rem]">
 
-            <TitleText text="Explore our projects" fontWeight="hostgro-bold" size='text-[2.2rem] sm:text-[3rem] lg:text-[3.75rem]' />
+            <TitleText text="Explore our projects" fontWeight="interbold" size='text-[2.2rem] sm:text-[3rem] lg:text-[3.75rem]' />
 
           </div>
 

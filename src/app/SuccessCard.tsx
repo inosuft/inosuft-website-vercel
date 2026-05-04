@@ -15,11 +15,11 @@ const SuccessCard: FC<ISuccessCard> = ({ image, desc, title, tag }) => {
                 style={{ backgroundImage: `url(${image})` }}>
 
                     <div className='space-y-[1rem] mb-7'>
-                        <p className='font-hostgro text-sm text-[#D5DDF0] sm:text-base'>{tag}</p>
-                        <TitleText text={title} size='text-[1.1rem] sm:text-[1.2rem] lg:text-[1.25rem]' fontWeight='frei-semibold' className='font-frei-bold leading-snug' />
+                        <p className='font-inter text-sm text-[#D5DDF0] sm:text-base'>{tag}</p>
+                        <TitleText text={title} size='text-[1.1rem] sm:text-[1.2rem] lg:text-[1.25rem]' fontWeight='intersemibold' className='font-frei-bold leading-snug' />
                     </div>
                     <div>
-                        <p className='text-sm leading-relaxed text-[#D5DDF0] sm:text-base'>{desc}</p>
+                        <p className='text-sm font-inter leading-relaxed text-[#D5DDF0] sm:text-base'>{desc}</p>
                     </div>
 
             </div>

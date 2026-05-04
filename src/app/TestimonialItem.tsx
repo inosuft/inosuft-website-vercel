@@ -19,7 +19,7 @@ const TestimonialItem:FC<IProjectItem> = ({testimonial, name, company, avatar}) 
 
                     <div className='space-y-[1rem]'>
 
-                        <p className="font-frei text-[15px] leading-relaxed text-[#D5DDF0] sm:text-base">{testimonial}</p>
+                        <p className="font-inter text-[15px] leading-relaxed text-[#D5DDF0] sm:text-base">{testimonial}</p>
 
                     </div>
 
@@ -36,8 +36,8 @@ const TestimonialItem:FC<IProjectItem> = ({testimonial, name, company, avatar}) 
                         </div>
 
                         <div>
-                            <TitleText text={name} fontWeight='hostgro-semibold' size='text-[1.06rem]' />
-                            <p className="font-hostgro text-[15px] text-color-white sm:text-base">{company}</p>
+                            <TitleText text={name} fontWeight='intersemibold' size='text-[1.06rem]' />
+                            <p className="font-inter text-[15px] text-color-white sm:text-base">{company}</p>
                         </div>
 
                     </div>

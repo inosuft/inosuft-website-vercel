@@ -54,8 +54,8 @@ const RevealBox = (props: IRevealBox) => {
                                 <Fragment key={item + index}>
 
                                     <div className="flex items-center gap-[1rem]">
-                                        <h2 className="font-frei-medium text-[15px] min-w-[2%] max-w-[2%]" style={{ color: '#cad1ee' }}>{ index+1 }.</h2>
-                                        <h2 className="font-frei-medium text-[15px] grow" style={{ color: '#cad1ee' }}>{ item }</h2>
+                                        <h2 className="font-intermedium text-[15px] min-w-[2%] max-w-[2%]" style={{ color: '#cad1ee' }}>{ index+1 }.</h2>
+                                        <h2 className="font-intermedium text-[15px] grow" style={{ color: '#cad1ee' }}>{ item }</h2>
                                     </div>
 
                                 </Fragment>

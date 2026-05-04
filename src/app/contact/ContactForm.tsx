@@ -56,13 +56,13 @@ const ContactForm = () => {
                   onClick={(e: any) => { }}
                 />
                 <div className="flex justify-center items-center gap-5 w-full">
-                  <a href="mailto:hello@inosuft.com" className='relative text-[#9CACD3] font-freisemibold text-[1.09rem]'>
+                  <a href="mailto:hello@inosuft.com" className='relative text-[#9CACD3] font-intersemibold text-[1.09rem]'>
                     <Icon type='feather' name='mail' size={18} className="absolute top-[2px] mr-2" />
-                    <span className='font-freisemibold text-[13px]'>hello@inosuft.com</span>
+                    <span className='font-intersemibold text-[13px]'>hello@inosuft.com</span>
                   </a>
-                  <a href="tel:+2348137031202" className='relative text-[#9CACD3] font-freisemibold text-[1.09rem]'>
+                  <a href="tel:+2348137031202" className='relative text-[#9CACD3] font-intersemibold text-[1.09rem]'>
                     <Icon type='feather' name='phone' size={18} className="absolute top-[2px] mr-2" />
-                    <span className='font-freisemibold text-[13px]'>+2348137031202</span>
+                    <span className='font-intersemibold text-[13px]'>+2348137031202</span>
                   </a>
 
                 </div>

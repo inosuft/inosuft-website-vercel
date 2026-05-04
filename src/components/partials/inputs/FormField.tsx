@@ -27,8 +27,8 @@ const FormField = (props: IFormField) => {
                 {
                     label &&
                     <label htmlFor={''} className={`mrgb0 ${label.className ? label.className : ''}`}>
-                        <span className={`font-mona${label.weight ? '-' + label.weight : ''} text-pag-900`} style={{ fontSize: `${label.fontSize}px` }}>{label.title}</span>
-                        {label.required ? <span className="text-color-red font-mona-medium relative text-[16px] top-[5px] left-[3px]">*</span> : ''}
+                        <span className={`font-inter${label.weight ? '-' + label.weight : ''} text-pag-900`} style={{ fontSize: `${label.fontSize}px` }}>{label.title}</span>
+                        {label.required ? <span className="text-color-red font-intermedium relative text-[16px] top-[5px] left-[3px]">*</span> : ''}
                     </label>
                 }
                 {children}

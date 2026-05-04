@@ -80,7 +80,7 @@ const TextInput = forwardRef((props: ITextInput, ref: ForwardedRef<any>) => {
 
     const cc = () => {
 
-        let result: string = `form-control transition-all duration-250 w-full font-mona text-[13px] border ${ch.h}`;
+        let result: string = `form-control transition-all duration-250 w-full font-inter text-[13px] border ${ch.h}`;
 
         // colors, borders and focus
         if (isError) {
@@ -154,7 +154,7 @@ const TextInput = forwardRef((props: ITextInput, ref: ForwardedRef<any>) => {
                 label &&
                 <label htmlFor={inputId} className={`mrgb0 ${label.className ? label.className : ''}`}>
                     <span className={`font-inter${label.weight ? '-' + label.weight : ''} text-[#9CACD3]`} style={{ fontSize: `${label.fontSize}px` }}>{label.title}</span>
-                    {label.required ? <span className="text-color-red font-mona-medium relative text-[16px] top-[5px] left-[3px]">*</span> : ''}
+                    {label.required ? <span className="text-color-red font-freimedium relative text-[16px] top-[5px] left-[3px]">*</span> : ''}
                 </label>
             }
 

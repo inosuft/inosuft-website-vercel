@@ -41,8 +41,8 @@ const NodeStreamsPage = ({ }) => {
 
                         <div className="mt-[1rem] min-h-[60vh] w-full space-y-[0.5rem] py-8 sm:py-12">
 
-                            <HeadingReveal text="Innovation And " className="mx-auto w-full max-w-[550px] text-center font-freibold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
-                            <HeadingReveal text="Digital Experiences" className="mx-auto w-full max-w-[750px] text-center font-freibold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
+                            <HeadingReveal text="Innovation And " className="mx-auto w-full max-w-[550px] text-center font-interbold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
+                            <HeadingReveal text="Digital Experiences" className="mx-auto w-full max-w-[750px] text-center font-interbold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
 
                             <Reveal delay={0.8} id="subcap" className="mx-auto my-8 w-full max-w-3xl px-2 sm:my-10">
                                 <p className="text-center font-inter sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">We’re a strategic technology company crafting & innovating valuable digital solutions to help businesses grow.</p>
@@ -325,7 +325,7 @@ const NodeStreamsPage = ({ }) => {
 
                 <div className="flex flex-col items-center justify-center gap-5 px-5 text-center sm:flex-row sm:gap-x-[3rem]">
 
-                    <h3 className="text-center font-frei-bold sm:text-[15px] md:text-[1.45rem] text-color-white">What to expect?</h3>
+                    <h3 className="text-center font-interbold sm:text-[15px] md:text-[1.45rem] text-color-white">What to expect?</h3>
 
                     <Button
                         type="primary"
@@ -492,7 +492,7 @@ const NodeStreamsPage = ({ }) => {
                     <div className=''>
                         <div className='mx-auto w-full max-w-[600px] space-y-[1.5rem] text-center sm:space-y-[2.5rem]'>
                             <h2 className='font-interxbold text-[2rem] leading-tight text-color-white sm:text-[2.5rem] lg:text-[3.125rem]'>Let’s help build your next product or solution</h2>
-                            <p className='font-frei text-base text-color-white sm:text-lg'>With our expertise and competence, we’re confident that, working with us, your next product / solution will see the light of day.</p>
+                            <p className='font-inter text-base text-color-white sm:text-lg'>With our expertise and competence, we’re confident that, working with us, your next product / solution will see the light of day.</p>
                         </div>
                     </div>
 
@@ -514,8 +514,8 @@ const NodeStreamsPage = ({ }) => {
                             onClick={(e) => { toggleShow(e) }}
                         />
                         <div className="flex justify-center items-center gap-5 w-full">
-                            <Link href="" className='relative text-[#9EA6ED] font-freixbold text-[1.09rem]'>
-                                <span className='font-freibold text-[1.09rem]'>More Works</span>
+                            <Link href="" className='relative text-[#9EA6ED] font-interxbold text-[1.09rem]'>
+                                <span className='font-interbold text-[1.09rem]'>More Works</span>
                                 <Icon type='feather' name='arrow-right' size={18} className="absolute top-[2px] ml-2" />
                             </Link>
 

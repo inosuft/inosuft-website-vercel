@@ -31,7 +31,7 @@ const Whatwedo = () => {
 
                         <TitleText
                             text="We’re passionate about innovation and building digital experiences to help grow individuals and businesses like yours."
-                            fontWeight="hostgro" size='text-[1rem] sm:text-[1.1rem] lg:text-[1.16rem]'
+                            fontWeight="inter" size='text-[1rem] sm:text-[1.1rem] lg:text-[1.16rem]'
                             className="w-full max-w-3xl"
                         />
 
@@ -48,15 +48,15 @@ const Whatwedo = () => {
                                     <div className='space-y-[1rem] pr-8'>
                                         <TitleText
                                             text={service.title}
-                                            fontWeight='hostgro-xbold'
+                                            fontWeight='interxbold'
                                             size={`text-[1.25rem]`}
                                             className='text-color-white'
                                         />
 
                                         <p className="sm:text-[15px] md:text-base">
-                                            <span className='font-frei text-[#D5DDF0]'>We craft intuitive, </span>
-                                            <span className='font-frei-xbold text-color-white'>high-impact UX/UI.</span>
-                                            <span className='font-frei text-[#D5DDF0]'> From research to final pixel, we ensure every interaction is seamless, engaging, and directly supports your goals.</span>
+                                            <span className='font-inter text-[#D5DDF0]'>We craft intuitive, </span>
+                                            <span className='font-interxbold text-color-white'>high-impact UX/UI.</span>
+                                            <span className='font-inter text-[#D5DDF0]'> From research to final pixel, we ensure every interaction is seamless, engaging, and directly supports your goals.</span>
                                         </p>
                                     </div>
                                 </div>

@@ -41,7 +41,7 @@ const ProjectItem: React.FC<IProjectItem> = ({ stacks, timeline, title, image, t
                     </Tilt3D>
                     <div>
                         <div className="min-w-0">
-                            <TitleText text={title} size='text-[1.5rem] sm:text-[1.65rem] lg:text-[1.55rem]' fontWeight='hostgro-semibold' className={`text-[#ABB8F5] leading-snug ${href ? 'transition-colors duration-300 group-hover:text-[#74D5F6]' : ''}`} />
+                            <TitleText text={title} size='text-[1.5rem] sm:text-[1.65rem] lg:text-[1.55rem]' fontWeight='intersemibold' className={`text-[#ABB8F5] leading-snug ${href ? 'transition-colors duration-300 group-hover:text-[#74D5F6]' : ''}`} />
                         </div>
                         
                     </div>

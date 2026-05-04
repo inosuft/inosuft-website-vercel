@@ -58,7 +58,7 @@ const SelectInput = forwardRef((props: ISelectInput, ref: ForwardedRef<any>) => 
 
     const cc = () => {
 
-        let result: string = `form-control transition-all duration-250 w-full appearance-none font-mona text-[13px] border ${ch.h}`;
+        let result: string = `form-control transition-all duration-250 w-full appearance-none font-inter text-[13px] border ${ch.h}`;
 
         // colors, borders and focus
         if (isError) {
