@@ -304,8 +304,8 @@ const NodeStreamsPage = ({ }) => {
                                 size: 14,
                                 weight: 'bold'
                             }}
-                            url=""
-                            onClick={(e) => { toggleShow(e) }}
+                            url="/contact"
+                            onClick={(e) => {}}
                         />
 
                     </div>
@@ -339,8 +339,8 @@ const NodeStreamsPage = ({ }) => {
                             size: 14,
                             weight: 'bold'
                         }}
-                        url=""
-                        onClick={(e) => { toggleShow(e) }}
+                        url="/about"
+                        onClick={(e) => { }}
                     />
 
                 </div>
