@@ -22,53 +22,53 @@ const Footer = (_props: IFooter) => {
 
             <div className="grid gap-[36px] md:grid-cols-3 md:gap-[48px]">
               <div>
-                <h3 className="font-frei-bold text-[20px] text-white">Services</h3>
+                <h3 className="font-interbold text-[20px] text-white">Services</h3>
                 <div className="mt-[22px] space-y-[18px] lg:mt-[31px] lg:space-y-[27px]">
-                  <Link href="/services" className="block font-frei text-[16px] text-[#ACBBE0]">
+                  <Link href="/services" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Software
                   </Link>
-                  <Link href="/services" className="block font-frei text-[16px] text-[#ACBBE0]">
+                  <Link href="/services" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Design
                   </Link>
-                  <Link href="/contact" className="block font-frei text-[16px] text-[#ACBBE0]">
+                  <Link href="/contact" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Download Brochure
                   </Link>
                 </div>
               </div>
 
               <div>
-                <h3 className="font-frei-bold text-[20px] text-white">Explore</h3>
+                <h3 className="font-interbold text-[20px] text-white">Explore</h3>
                 <div className="mt-[22px] space-y-[18px] lg:mt-[31px] lg:space-y-[27px]">
-                  <Link href="/services" className="block font-frei text-[16px] text-[#ACBBE0]">
+                  <Link href="/services" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Services
                   </Link>
-                  <Link href="/about" className="block font-frei text-[16px] text-[#ACBBE0]">
+                  <Link href="/about" className="block font-inter text-[16px] text-[#ACBBE0]">
                     About
                   </Link>
-                  <Link href="/projects" className="block font-frei text-[16px] text-[#ACBBE0]">
+                  <Link href="/projects" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Products
                   </Link>
-                  <Link href="/blog" className="block font-frei text-[16px] text-[#ACBBE0]">
+                  <Link href="/blog" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Blogs
                   </Link>
-                  <Link href="/contact" className="block font-frei text-[16px] text-[#ACBBE0]">
+                  <Link href="/contact" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Contact
                   </Link>
                 </div>
               </div>
 
               <div>
-                <h3 className="font-frei-bold text-[20px] text-white">Say Hello</h3>
+                <h3 className="font-interbold text-[20px] text-white">Say Hello</h3>
                 <div className="mt-[22px] space-y-[18px] lg:mt-[31px] lg:space-y-[27px]">
                   <a
                     href="tel:+2348137031202"
-                    className="block font-frei text-[16px] text-[#ACBBE0]"
+                    className="block font-inter text-[16px] text-[#ACBBE0]"
                   >
                     Line: +234 813 703 1202
                   </a>
                   <a
                     href="mailto:hello@inosuft.com"
-                    className="block font-frei text-[16px] text-[#ACBBE0]"
+                    className="block font-inter text-[16px] text-[#ACBBE0]"
                   >
                     Email: hello@inosuft.com
                   </a>
@@ -105,7 +105,7 @@ const Footer = (_props: IFooter) => {
 
       <div className="border-t border-[#151F52]">
         <Wrapper both>
-          <div className="mx-auto flex max-w-[1440px] flex-col gap-[16px] py-[28px] font-frei text-[14px] leading-[1.635] text-[#ACBBE0] lg:flex-row lg:items-center lg:justify-between lg:py-[36px]">
+          <div className="mx-auto flex max-w-[1440px] flex-col gap-[16px] py-[28px] font-inter text-[14px] leading-[1.635] text-[#ACBBE0] lg:flex-row lg:items-center lg:justify-between lg:py-[36px]">
             <p>{`Copyright @${year}, Inosuft Technologies.`}</p>
             <Link href="/" className="text-[#ACBBE0]">
               Privacy Policy

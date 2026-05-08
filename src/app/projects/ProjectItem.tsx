@@ -39,21 +39,15 @@ const ProjectItem: React.FC<IProjectItem> = ({ stacks, timeline, title, image, t
                             </div>
                         </div>
                     </Tilt3D>
-                    <div className="grid gap-5 border-b border-white/10 pb-5 sm:grid-cols-2">
+                    <div>
                         <div className="min-w-0">
-                            <h3 className='font-intermedium text-[1.25rem] text-[#ABB8F5]'>Tech Stack</h3>
-                            <p className='font-inter text-[1rem] leading-relaxed text-[#7A87C4] sm:text-[1.1rem] lg:text-[1.25rem]'>{stacks}</p>
+                            <TitleText text={title} size='text-[1.5rem] sm:text-[1.65rem] lg:text-[1.55rem]' fontWeight='intersemibold' className={`text-[#ABB8F5] leading-snug ${href ? 'transition-colors duration-300 group-hover:text-[#74D5F6]' : ''}`} />
                         </div>
-                        <div className="min-w-0 sm:text-right">
-                            <h3 className='font-intermedium text-[1.25rem] text-[#ABB8F5]'>Timeline</h3>
-                            <p className='font-inter text-[1rem] leading-relaxed text-[#7A87C4] sm:text-[1.1rem] lg:text-[1.25rem]'>{timeline}</p>
-                        </div>
+                        
                     </div>
 
                 </div>
-                <div>
-                    <TitleText text={title} size='text-[1.5rem] sm:text-[1.65rem] lg:text-[1.75rem]' fontWeight='hostgro-semibold' className={`leading-snug ${href ? 'transition-colors duration-300 group-hover:text-[#74D5F6]' : ''}`} />
-                </div>
+                
             </Link>
         </>
     )

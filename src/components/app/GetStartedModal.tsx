@@ -52,7 +52,7 @@ const GetStartedModal = (props: IGetStartedModal) => {
                                 <Link href='' key={type.title + index} onClick={(e) => setActive(type.title)} className={`md:min-h-[268px]  md:min-w-[334px] min-w-full rounded-2xl md:p-2 ${active === type.title ? 'md:border border-pacb-500' : 'md:border border-pag-200'}`}>
 
                                     <div className={`min-h-[205px] bg-center bg-cover bg-no-repeat rounded-2xl md:block hidden`} style={{ backgroundImage: `url(${type.img})` }}></div>
-                                    <p className={`text-center capitalize mt-3 ${active === type.title ? 'text-pacb-500 font-hostgro-medium ' : 'font-hostgro text-pag-600'}`}>{type.desc}</p>
+                                    <p className={`text-center capitalize mt-3 ${active === type.title ? 'text-pacb-500 font-intermedium ' : 'font-inter text-pag-600'}`}>{type.desc}</p>
 
                                 </Link>
 
@@ -68,9 +68,9 @@ const GetStartedModal = (props: IGetStartedModal) => {
 
                             {
                                 active === 'talent' ?
-                                    <p className="font-hostgro text-pag-900 text-base"> Grow your career in a measurable and intentional way.</p>
+                                    <p className="font-inter text-pag-900 text-base"> Grow your career in a measurable and intentional way.</p>
                                     :
-                                    <p className="font-hostgro text-pag-900 text-base">Businesses build high-performing Talents/Teams.</p>
+                                    <p className="font-inter text-pag-900 text-base">Businesses build high-performing Talents/Teams.</p>
                             }
                         </div>
 

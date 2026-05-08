@@ -18,8 +18,8 @@ const PageBanner: FC<IPageBannerProps> = ({ title, desc, bgImage }) => {
 
                 <Wrapper both>
                     <div className='mx-auto w-full max-w-4xl space-y-[1rem] text-center sm:space-y-[1.5rem]'>
-                        <TitleText text={title} size='text-[2.3rem] sm:text-[3rem] lg:text-[3.75rem]' fontWeight='interbold' className='leading-tight' />
-                        <p className='font-frei text-[1rem] text-white/90 sm:text-[1.1rem] lg:text-[1.25rem]'>{desc}</p>
+                        <TitleText text={title} size='text-[1.7rem] sm:text-[3rem] lg:text-[3.75rem]' fontWeight='interbold' className='leading-tight' />
+                        <p className='font-frei text-[0.9rem] text-white/90 sm:text-[1.1rem] lg:text-[1.25rem]'>{desc}</p>
                     </div>
                 </Wrapper>
 
