@@ -100,7 +100,7 @@ const Navbar = (props: INavbar) => {
                                             <Fragment key={link.name + index}>
                                                 <li className="link-item">
                                                     <Link href={link.onClick ? '' : link.url}
-                                                        className="nav-link font-hostgro text-base text-white"
+                                                        className="nav-link font-inter text-base text-white"
                                                         onClick={(e) => {
                                                             if (link.onClick) {
                                                                 e.preventDefault();
@@ -199,7 +199,7 @@ const Navbar = (props: INavbar) => {
                                         <Fragment key={link.name + index}>
                                             <li className="link-item">
                                                 <Link href={link.onClick ? '' : link.url}
-                                                    className="nav-link flex min-h-12 items-center rounded-xl px-3 py-3 font-hostgro-medium text-[15px] text-white transition-colors duration-200 hover:bg-white/60"
+                                                    className="nav-link flex min-h-12 items-center rounded-xl px-3 py-3 font-intermedium text-[15px] text-white transition-colors duration-200 hover:bg-white/60"
                                                     onClick={(e) => {
                                                         if (link.onClick) {
                                                             e.preventDefault();

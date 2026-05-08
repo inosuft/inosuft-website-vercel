@@ -88,7 +88,7 @@ const IconButton = (props: IIconButton) => {
                     label &&
                     <>
                         <span style={{ fontSize: `${label.size ? label.size : '13'}px` }}
-                            className={`text-pas-950 font-hostgro${label.weight && label.weight !== 'regular' ? '-' + label.weight : ''} ${label.className ? label.className : ''}`}>{label.text}</span>
+                            className={`text-pas-950 font-inter${label.weight && label.weight !== 'regular' ? '-' + label.weight : ''} ${label.className ? label.className : ''}`}>{label.text}</span>
                     </>
                 }
             </Link>

@@ -24,7 +24,7 @@ const FaqItem: FC<IFaqItem> = ({ question, answer }) => {
 
             <div className="flex flex-col">
                 <div className="flex justify-between items-center mb-4 cursor-pointer" onClick={toggleShow}>
-                    <TitleText text={question} fontWeight='intersemibold' size='text-[1.25rem]' />
+                    <TitleText text={question} fontWeight='intersemibold' size='text-base md:text-[1.25rem]' />
                     <motion.div
                         animate={{ rotate: show ? 180 : 0 }}
                         transition={{ duration: 0.2 }}
@@ -42,7 +42,7 @@ const FaqItem: FC<IFaqItem> = ({ question, answer }) => {
                             variants={{ open: { opacity: 1, height: "auto" }, collapsed: { opacity: 0, height: 0 } }}
                             transition={{ duration: 0.4, ease: [0.04, 0.62, 0.23, 0.98] }}
                             className="overflow-hidden">
-                            <p className={`font-frei text-[#CAD1EE] text-base`}>{answer}</p>
+                            <p className={`font-inter text-[#CAD1EE] text-base`}>{answer}</p>
                         </motion.div>)}
                 </AnimatePresence>
 

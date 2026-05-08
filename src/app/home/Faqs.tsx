@@ -20,7 +20,7 @@ const Faqs = () => {
 
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[40%_1fr] lg:justify-between lg:gap-12">
 
-            <TitleText text='Frequently Asked Questions' size='text-[2rem] sm:text-[2.35rem] lg:text-[2.813rem]' fontWeight='inter-extrabold' className='text-color-white leading-tight' />
+            <TitleText text='Frequently Asked Questions' size='text-[2rem] sm:text-[2.35rem] lg:text-[2.813rem]' fontWeight='interxbold' className='text-color-white leading-tight' />
 
             <div className='flex w-full flex-col'>
 

@@ -35,7 +35,7 @@ const ImageTextDesc: FC<IImageTextDesc> = ({ gap, title, desc, image, imageBg })
                     className='text-color-white leading-tight'
                 />
 
-                <p className="font-hostgro text-[15px] leading-relaxed text-color-white sm:text-base">{desc ? desc : ''}</p>
+                <p className="font-inter text-[15px] leading-relaxed text-color-white sm:text-base">{desc ? desc : ''}</p>
 
             </div>
         </>

@@ -69,7 +69,7 @@ const TextAreaInput = forwardRef((props: ITextAreaInput, ref: ForwardedRef<any>)
 
     const cc = () => {
 
-        let result: string = `form-control transition-all duration-250 w-full py-[0.5rem] px-[1rem] font-mona text-[13px] border`;
+        let result: string = `form-control transition-all duration-250 w-full py-[0.5rem] px-[1rem] font-inter text-[13px] border`;
 
         // colors, borders and focus
         if (isError) {
