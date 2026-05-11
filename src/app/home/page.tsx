@@ -19,9 +19,11 @@ import SuccessCard from "../SuccessCard";
 import Link from "next/link";
 import Faqs from "./Faqs";
 import MarqueLogos from "@/components/app/MarqueLogos";
+import useGoTo from "@/hooks/useGoTo";
 
 const NodeStreamsPage = ({ }) => {
 
+    const { goTo } = useGoTo()
     const [show, setShow] = useState<boolean>(false);
 
     const toggleShow = (e: any) => {
@@ -201,7 +203,7 @@ const NodeStreamsPage = ({ }) => {
                             </div>
                         ))}
                     </div>
-                  
+
 
                 </Wrapper>
 
@@ -305,7 +307,7 @@ const NodeStreamsPage = ({ }) => {
                                 weight: 'bold'
                             }}
                             url="/contact"
-                            onClick={(e) => {}}
+                            onClick={(e) => { }}
                         />
 
                     </div>
@@ -348,7 +350,7 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* What clients say */}
-            <section className="min-h-screen bg-[#0A0E22] pb-[6rem] pt-[5rem] sm:pb-[8rem] sm:pt-[6rem] lg:pb-[10rem]">
+            <section className="min-h-[60vh] bg-[#0A0E22] pb-[6rem] pt-[5rem] sm:pb-[8rem] sm:pt-[6rem] lg:pb-[5rem]">
 
                 <div className="flex flex-col gap-y-[3.5rem]">
 
@@ -368,21 +370,21 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* Our Team */}
-            <section className="xl:min-h-[70vh] bg-[#0A0E22] pb-[5rem] pt-[5rem] sm:pb-[6rem] sm:pt-[6rem]">
+            <section className="bg-[#0A0E22] pb-[3rem] pt-[5rem] sm:pb-[6rem] sm:pt-[6rem]">
 
                 <Wrapper both>
 
                     <div className="flex flex-col gap-y-[3.5rem]">
 
-                    <div className="mx-auto mb-12 flex flex-col items-center space-y-[1.5rem] text-center">
+                        <div className="mx-auto mb-12 flex flex-col items-center space-y-[1.5rem] text-center">
 
                             <TitleText
                                 text="A Dedicated Team Of Professionals"
-                            fontWeight="interxbold" size='text-[2rem] sm:text-[2.2rem] lg:text-[2.5rem]'
-                            className="w-full max-w-3xl"
-                        />
+                                fontWeight="interxbold" size='text-[2rem] sm:text-[2.2rem] lg:text-[2.5rem]'
+                                className="w-full max-w-3xl"
+                            />
 
-                    </div>
+                        </div>
 
                         <div className="full-service grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-4">
 
@@ -447,17 +449,15 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* Why choose */}
-            <section className="w-full bg-[#0A0E22] py-16 sm:py-20">
+            <section className="w-full bg-[#0A0E22] py-8 sm:py-6">
 
                 <Wrapper both>
-
-                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[3rem] pt-[1rem]', bottom: 'md:pb-[3rem] pb-[1rem]' }} />
 
                     <div className="mb-12 w-full max-w-4xl space-y-[2rem]">
 
                         <TitleText
                             text="Your success is our priority"
-                            fontWeight="interbold" size='text-[1.8rem] sm:text-[2rem] lg:text-[2.2rem]'
+                            fontWeight="interbold" size='text-2xl md:text-[2rem] xl:text-[2.2rem] lg:text-[1.8rem]'
                         />
 
                     </div>
@@ -478,20 +478,18 @@ const NodeStreamsPage = ({ }) => {
 
                     </div>
 
-                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[2rem]', bottom: 'md:pb-[2rem]' }} />
-
                 </Wrapper>
 
             </section>
 
             {/* Let's build */}
-            <section className='section min-h-[520px] bg-center bg-cover bg-no-repeat px-5 py-16 sm:min-h-[592px]' style={{ backgroundImage: `url("../../../images/assets/bg@work.webp")` }}>
+            <section className='section xl:min-h-[520px] bg-center bg-cover bg-no-repeat px-5 md:py-16 py-8  min-h-[292px]' style={{ backgroundImage: `url("../../../images/assets/bg@work.webp")` }}>
 
                 <div className='flex h-full flex-col items-center justify-center space-y-[2rem] sm:space-y-[3.5rem]'>
 
                     <div className=''>
                         <div className='mx-auto w-full max-w-[600px] space-y-[1.5rem] text-center sm:space-y-[2.5rem]'>
-                            <h2 className='font-interxbold text-[2rem] leading-tight text-color-white sm:text-[2.5rem] lg:text-[3.125rem]'>Let’s help build your next product or solution</h2>
+                            <h2 className='font-interxbold text-2xl leading-tight text-color-white sm:text-[2.5rem] lg:text-[3.125rem]'>Let’s help build your next product or solution</h2>
                             <p className='font-inter text-base text-color-white sm:text-lg'>With our expertise and competence, we’re confident that, working with us, your next product / solution will see the light of day.</p>
                         </div>
                     </div>
@@ -511,12 +509,12 @@ const NodeStreamsPage = ({ }) => {
                                 weight: 'bold'
                             }}
                             url=""
-                            onClick={(e) => { toggleShow(e) }}
+                            onClick={(e) => { goTo('/contact') }}
                         />
                         <div className="flex justify-center items-center gap-5 w-full">
-                            <Link href="" className='relative text-[#9EA6ED] font-interxbold text-[1.09rem]'>
-                                <span className='font-interbold text-[1.09rem]'>More Works</span>
-                                <Icon type='feather' name='arrow-right' size={18} className="absolute top-[2px] ml-2" />
+                            <Link href="/projects" className='relative text-[#9EA6ED] text-[1.09rem]'>
+                                <span className='font-interbold text-[1.09rem] font-interxbold '>More Works</span>
+                                <Icon type='polio' name='fast-arrow-right' size={22} className="absolute top-1 ml-2" />
                             </Link>
 
                         </div>
@@ -532,14 +530,6 @@ const NodeStreamsPage = ({ }) => {
                 <Faqs />
             </section>
 
-
-            <GetStartedModal
-                show={show}
-                flattened={true}
-                title={`Verification`}
-                closeModal={toggleShow}
-                size="xxlg"
-            />
         </>
     )
 };
