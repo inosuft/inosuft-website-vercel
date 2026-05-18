@@ -1,13 +1,13 @@
 'use client'
 import Logo from "@/components/ui/Logo";
 import Link from "next/link";
-import React, { useEffect, useState, useContext, Fragment } from "react"
+import React, { useEffect, useState, Fragment } from "react"
 import Button from "../buttons/Button";
 import Icon from "../icons/Icon";
 import { INavbar } from "@/utils/interfaces.util";
 import helper from "@/utils/helper.util";
-import GetStartedModal from "@/components/app/GetStartedModal";
 import Wrapper from "@/components/ui/Wrapper";
+import useGoTo from "@/hooks/useGoTo";
 
 
 const Navbar = (props: INavbar) => {
@@ -17,6 +17,8 @@ const Navbar = (props: INavbar) => {
         className = '',
         links,
     } = props;
+
+    const {goTo} = useGoTo()
 
     const [isOpen, setIsOpen] = useState<boolean>(false);
     const [headerBg, setHeaderBg] = useState<string>('');
@@ -57,11 +59,6 @@ const Navbar = (props: INavbar) => {
     const toggleMenu = () => {
         setIsOpen(!isOpen);
     };
-
-    const toggleShow = (e: any) => {
-        if (e) { e.preventDefault() }
-        setShow(!show)
-    }
 
     const cc = () => {
 
@@ -131,8 +128,7 @@ const Navbar = (props: INavbar) => {
                                     size: 14,
                                     weight: 'semibold'
                                 }}
-                                url=""
-                                onClick={(e) => { toggleShow(e)}}
+                                onClick={(e) => { goTo('/contact')}}
                             />
                         </div>
 
@@ -227,10 +223,7 @@ const Navbar = (props: INavbar) => {
                                     size: 14,
                                     weight: 'bold'
                                 }}
-                                onClick={(e) => {
-                                    setIsOpen(false);
-                                    toggleShow(e);
-                                }}
+                                onClick={(e) => {goTo('/contact')}}
                             />
                         </div>
                     </div>

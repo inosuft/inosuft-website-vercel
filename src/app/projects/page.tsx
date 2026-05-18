@@ -32,8 +32,6 @@ const ProjectsPage = () => {
                   <ProjectItem
                     image={item.image}
                     title={item.title}
-                    stacks={item.stacks}
-                    timeline={item.timeline}
                     type={item.type}
                     href={item.href}
                   />

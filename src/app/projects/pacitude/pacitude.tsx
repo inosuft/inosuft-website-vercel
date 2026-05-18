@@ -97,7 +97,7 @@ const PacitudePage = () => {
                 Client:
               </p>
               <img
-                src="/images/assets/pacitude-logo.svg"
+                src="/images/assets/pacitude-logo-white.svg"
                 alt="Terraswitch"
                 className="mt-2 w-[120px]"
               />

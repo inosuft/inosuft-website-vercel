@@ -271,7 +271,7 @@ const page = () => {
             </section>
 
             {/* Our Team */}
-            <section className="xl:min-h-screen md:pb-[6rem] pb-[2rem] md:pt-[6rem] pt-[2rem]">
+            <section className="xl:min-h-screen md:pb-[4rem] pb-[2rem] md:pt-[3rem] pt-[2rem]">
 
                 <Wrapper both>
 
@@ -300,7 +300,7 @@ const page = () => {
             </section>
 
             {/* marquetext */}
-            <section className='flex xl:min-h-[60vh] flex-col md:pb-[6rem] pb-[2rem] md:pt-[4rem] pt-[2rem]'>
+            <section className='flex xl:min-h-[60vh] flex-col md:pb-[3rem] pb-[2rem] md:pt-[3rem] pt-[2rem]'>
 
                 <Wrapper both>
                     <TitleText text="Custom solutions for every sector" fontWeight="interxbold" size='text-[1.5rem] sm:text-[2.2rem] lg:text-[2.5rem]' className='text-center' />
@@ -320,7 +320,7 @@ const page = () => {
             </section>
 
             {/* What clients say */}
-            <section className="min-h-screen bg-[#0A0E22] xl:pb-[10rem] lg:pb-[4rem] md:pb-[3rem] pb-[2rem] xl:pt-[6rem] lg:pt-[4rem] md:pt-[3rem] pt-[2rem]">
+            <section className="bg-[#0A0E22] xl:pb-[10rem] lg:pb-[4rem] md:pb-[3rem] pb-[2rem] xl:pt-[6rem] lg:pt-[4rem] md:pt-[3rem] pt-[2rem]">
 
                 <div className="flex flex-col gap-y-[3.5rem]">
 
