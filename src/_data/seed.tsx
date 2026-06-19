@@ -52,11 +52,11 @@ export const LOGOS = [
     '../../../images/assets/latonilux-logo.svg',
 ]
 export const services = [
-  'API Infrastructure',
-  'Compliance Automation',
-  'Analytics & Reporting',
-  'Developer Experience ',
-  'Platform Governance & Operations',
+    'API Infrastructure',
+    'Compliance Automation',
+    'Analytics & Reporting',
+    'Developer Experience ',
+    'Platform Governance & Operations',
 ]
 
 export const customIndustries = ['CORPORATE', 'MANUFACTURING', 'REAL ESTATE', 'HEALTHCARE', 'GAMING', 'HOSPITALITY', 'TRAVEL', 'EDUCATION', 'FINTECH']
@@ -78,9 +78,9 @@ export const projects = [
 
 export const successStories = [
     { tag: 'Implementation that meets regulation', title: 'HIPAA- and GDPR-certified expertise for Healthcare and beyond.', desc: "Since 2019, we’ve gained HIPAA and GDPR certifications and industry recognition, delivering hundreds of products in Healthcare, SaaS, FinTech, and EdTech — where compliance and UX go hand in hand." },
-    { tag: 'Design that lasts beyond trends', title: 'We don’t chase fads. We build digital products that stay relevant.', desc: 'Our work looks sharp today and stays usable tomorrow — designed around long-term value, not short-term gimmicks. Scalable systems, brand consistency, and smart UX that grows with your product.'},
+    { tag: 'Design that lasts beyond trends', title: 'We don’t chase fads. We build digital products that stay relevant.', desc: 'Our work looks sharp today and stays usable tomorrow — designed around long-term value, not short-term gimmicks. Scalable systems, brand consistency, and smart UX that grows with your product.' },
     { tag: 'Design that’s developer-ready', title: 'We design for implementation, not handoff.', desc: "Every component is built with devs in mind: design tokens, accessibility, reusability, and real-world constraints. We collaborate with your team, reuse existing elements, and stay involved until everything’s live." },
-    { tag: 'Local presence. Global delivery', title: 'Work directly with the doers — not a chain of account managers.', desc: "Collaborate with UX strategists in North America, while our senior design and development teams in Europe deliver fast, consistent results. We integrate into your tools and workflow, working as part of your team — from a single embedded designer to a full product squad."},
+    { tag: 'Local presence. Global delivery', title: 'Work directly with the doers — not a chain of account managers.', desc: "Collaborate with UX strategists in North America, while our senior design and development teams in Europe deliver fast, consistent results. We integrate into your tools and workflow, working as part of your team — from a single embedded designer to a full product squad." },
 ]
 
 export const testimonials = [
@@ -145,12 +145,18 @@ export const blogCategories = [
 ]
 
 export const aboutStrategies = [
-    {title: 'Partners, not vendors', desc: 'We collaborate closely with our clients and become part of the product journey. From early ideation to launch and beyond, we work as partners invested in the success of the solution.', iconName: 'group'},
-    {title: 'Design that holds up over time', desc: 'Our design approach focuses on systems, not one-off screens. We build thoughtful product experiences that remain usable, scalable, and adaptable as products evolve.', iconName: 'pizza-slice'},
-    {title: 'Developer-ready by default', desc: 'Our work bridges design and engineering seamlessly. We build with implementation in mind, ensuring that products move efficiently from concept to production.', iconName: 'code'},
-    {title: 'Process you can follow', desc: 'Transparency guides our work. From planning to delivery, our process keeps clients involved, informed, and confident in the direction of the product.', iconName: 'refresh-double'},
-    {title: 'Product-led design thinking', desc: 'We design with the product lifecycle in mind. From idea validation to scalable platforms, we align user experience with business and technical goals.', iconName: 'archery'},
-    {title: 'People who care about the work', desc: 'Our team is deeply invested in what we build. Curiosity, craftsmanship, and a strong sense of ownership drive the quality of every project we deliver.', iconName: 'heart'},
+    { title: 'Partners, not vendors', desc: 'We collaborate closely with our clients and become part of the product journey. From early ideation to launch and beyond, we work as partners invested in the success of the solution.', iconName: 'group' },
+    { title: 'Design that holds up over time', desc: 'Our design approach focuses on systems, not one-off screens. We build thoughtful product experiences that remain usable, scalable, and adaptable as products evolve.', iconName: 'pizza-slice' },
+    { title: 'Developer-ready by default', desc: 'Our work bridges design and engineering seamlessly. We build with implementation in mind, ensuring that products move efficiently from concept to production.', iconName: 'code' },
+    { title: 'Process you can follow', desc: 'Transparency guides our work. From planning to delivery, our process keeps clients involved, informed, and confident in the direction of the product.', iconName: 'refresh-double' },
+    { title: 'Product-led design thinking', desc: 'We design with the product lifecycle in mind. From idea validation to scalable platforms, we align user experience with business and technical goals.', iconName: 'archery' },
+    { title: 'People who care about the work', desc: 'Our team is deeply invested in what we build. Curiosity, craftsmanship, and a strong sense of ownership drive the quality of every project we deliver.', iconName: 'heart' },
+]
+
+export const projectAvatars = [
+    { name: 'sandra', avatar: 'https://storage.googleapis.com/pacitude-buckets/sandra.png' },
+    { name: 'femi', avatar: 'https://storage.googleapis.com/pacitude-buckets/femi.png' },
+    { name: 'vivek', avatar: 'https://storage.googleapis.com/pacitude-buckets/vivek.png' },
 ]
 
 export {

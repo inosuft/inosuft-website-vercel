@@ -1,6 +1,6 @@
 'use client'
-import React, { useState } from "react"
-import { approaches, BUILDING_STARTUP, projects, successStories } from "@/_data/seed";
+import React, { Fragment, useState } from "react"
+import { approaches, BUILDING_STARTUP, projectAvatars, projects, successStories } from "@/_data/seed";
 import HeadingReveal from "@/components/Animations/HeadingReveal";
 import Reveal from "@/components/Animations/Reveal";
 import TitleText from "@/components/Animations/TitleText";
@@ -19,9 +19,13 @@ import SuccessCard from "../SuccessCard";
 import Link from "next/link";
 import Faqs from "./Faqs";
 import MarqueLogos from "@/components/app/MarqueLogos";
+import useGoTo from "@/hooks/useGoTo";
+import Tilt3D from "@/components/ui/Tilt3D";
+import UserAvatar from "@/components/ui/UserAvatar";
 
 const NodeStreamsPage = ({ }) => {
 
+    const { goTo } = useGoTo()
     const [show, setShow] = useState<boolean>(false);
 
     const toggleShow = (e: any) => {
@@ -62,8 +66,7 @@ const NodeStreamsPage = ({ }) => {
                                         size: 14,
                                         weight: 'bold'
                                     }}
-                                    url=""
-                                    onClick={(e) => { toggleShow(e) }}
+                                    onClick={(e) => { goTo('/contact') }}
                                 />
 
                             </Reveal>
@@ -186,8 +189,7 @@ const NodeStreamsPage = ({ }) => {
                                                         size: 14,
                                                         weight: 'bold'
                                                     }}
-                                                    url=""
-                                                    onClick={(e) => { toggleShow(e) }}
+                                                    onClick={(e) => { goTo('/contact') }}
                                                 />
                                             </div>
                                         </div>
@@ -201,18 +203,17 @@ const NodeStreamsPage = ({ }) => {
                             </div>
                         ))}
                     </div>
-                  
 
                 </Wrapper>
 
             </section>
 
             {/* Our Approach */}
-            <section className="flex xl:min-h-screen items-center bg-center bg-cover bg-no-repeat" style={{ backgroundImage: `url("../../../images/assets/bg@approach.webp")` }}>
+            <section className="flex xl:min-h-[90vh] items-center bg-center bg-cover bg-no-repeat" style={{ backgroundImage: `url("../../../images/assets/bg@approach.webp")` }}>
 
                 <Wrapper both>
 
-                    <div className="grid grid-cols-1 gap-8 pb-[3rem] pt-[5rem] lg:grid-cols-3 lg:pt-[7rem] lg:pb-[10rem]">
+                    <div className="grid grid-cols-1 gap-8 pb-[3rem] pt-[5rem] lg:grid-cols-3 lg:pt-[7rem] lg:pb-[7rem]">
 
                         <div className="hidden lg:block"></div>
                         <div className="flex flex-col gap-y-[2rem] lg:col-span-2 lg:gap-y-[3rem]">
@@ -254,11 +255,11 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* Projects */}
-            <section className="w-full bg-[#0A0E22] md:py-20 py-8">
+            <section className="w-full bg-[#0A0E22] md:py-10 py-8">
 
                 <Wrapper both>
 
-                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[3rem] pt-[1rem]', bottom: 'md:pb-[3rem] pb-[1rem]' }} />
+                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[1rem] pt-[1rem]', bottom: 'md:pb-[3rem] pb-[1rem]' }} />
 
                     <div className="mb-12 ">
 
@@ -277,14 +278,79 @@ const NodeStreamsPage = ({ }) => {
                                     <ProjectItem
                                         image={item.image}
                                         title={item.title}
-                                        stacks={item.stacks}
                                         type={item.type}
-                                        timeline={item.timeline}
                                         href={item.href}
                                     />
                                 </div>
                             ))
                         }
+
+                        <div>
+                            <Tilt3D className='w-full' maxTilt={6}>
+
+                                <div className="flex flex-col gap-5 min-h-[260px] w-full justify-center rounded-[1.314rem] bg-[#151E4B] p-14 transition-transform duration-300 group-hover:-translate-y-1 md:min-h-[17rem] lg:min-h-[25rem] xl:min-h-[64.6vh]">
+
+                                    <TitleText text='LIKE WHAT YOU SEE?' size="md:text-[3.25rem] text-[1.8rem]" fontWeight="interbold" className="max-w-[300px] w-full text-start leading-tight" />
+                                    <p className="font-inter text-base text-white/80 max-w-[420px] w-full">Explore our portfolio and discover what we can achieve for you. Let’s create something extraordinary together.</p>
+
+                                    <div className="flex items-center gap-4">
+
+                                        <Link href='/projects' className="w-[236px] h-[58px] px-5 rounded-[7px] flex items-center justify-between bg-[linear-gradient(85.39deg,_#981CFA_3.03%,_#03CEDB_110.78%)]">
+
+                                            <div className="flex items-center">
+
+                                                <div className="w-[36px] h-[36px] rounded-full border-2 border-white flex items-center justify-center">
+                                                    <UserAvatar
+                                                        size="w-[35px] h-[35px]"
+                                                        className="topbar-avatar"
+                                                        avatar={'https://storage.googleapis.com/pacitude-buckets/sandra.png'}
+                                                        name={'Sandra'}
+                                                    />
+                                                </div>
+
+                                                <div className="w-[36px] h-[36px] rounded-full border-2 border-white flex items-center justify-center -m-2">
+                                                    <UserAvatar
+                                                        size="w-[35px] h-[35px]"
+                                                        className="topbar-avatar"
+                                                        avatar={'https://storage.googleapis.com/pacitude-buckets/femi.png'}
+                                                        name={'Femi'}
+                                                    />
+                                                </div>
+
+                                                <div className="w-[36px] h-[36px] rounded-full border-2 border-white flex items-center justify-center -m-1">
+                                                    <UserAvatar
+                                                        size="w-[35px] h-[35px]"
+                                                        className="topbar-avatar"
+                                                        avatar={'https://storage.googleapis.com/pacitude-buckets/vivek.png'}
+                                                        name={'Vivek'}
+                                                    />
+                                                </div>
+
+                                            </div>
+
+                                            <span className="font-intersemibold text-lg text-white">LET'S TALK</span>
+
+                                        </Link>
+
+                                        <Button
+                                            type="ghost"
+                                            semantic="blue"
+                                            size="lg"
+                                            block={false}
+                                            loading={false}
+                                            className="form-button min-w-[160px] font-intersemibold text-lg text-white"
+                                            text={{
+                                                label: `SEE WORKS`,
+                                                size: 14,
+                                                weight: 'bold'
+                                            }}
+                                            onClick={(e) => { goTo('/contact') }}
+                                        />
+
+                                    </div>
+                                </div>
+                            </Tilt3D>
+                        </div>
 
                     </div>
 
@@ -304,8 +370,7 @@ const NodeStreamsPage = ({ }) => {
                                 size: 14,
                                 weight: 'bold'
                             }}
-                            url="/contact"
-                            onClick={(e) => {}}
+                            onClick={(e) => { goTo('/contact') }}
                         />
 
                     </div>
@@ -317,7 +382,7 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* What to expect */}
-            <section className="min-h-screen bg-center bg-cover bg-no-repeat pb-[5rem] pt-[5rem] sm:pb-[6rem] sm:pt-[6rem] lg:pb-[7rem]" style={{ backgroundImage: `url("../../../images/assets/bg@what.webp")` }}>
+            <section className="min-h-screen bg-center bg-cover bg-no-repeat pb-[5rem] pt-[5rem] sm:pb-[6rem] md:pt-[3rem] lg:pb-[7rem]" style={{ backgroundImage: `url("../../../images/assets/bg@what.webp")` }}>
 
                 <Whatwedo />
 
@@ -348,11 +413,17 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* What clients say */}
-            <section className="min-h-screen bg-[#0A0E22] pb-[6rem] pt-[5rem] sm:pb-[8rem] sm:pt-[6rem] lg:pb-[10rem]">
+            <section className="min-h-[60vh] bg-[#0A0E22] pb-[6rem] pt-[5rem] sm:pb-[8rem] sm:pt-[6rem] lg:pb-[5rem]">
 
                 <div className="flex flex-col gap-y-[3.5rem]">
 
                     <div className="mx-auto mb-12 flex flex-col items-center space-y-[1.5rem] px-5 text-center">
+
+                        <TitleText
+                            text="WHAT OUR CLIENT SAY"
+                            fontWeight="intersemibold" size='text-[1rem] sm:text-[1.08rem] lg:text-[3.129rem]'
+                            className="w-full max-w-4xl"
+                        />
 
                         <TitleText
                             text="We believe in getting the details right, keeping our promises, and always going the extra mile. It’s how we work and why our clients trust us."
@@ -368,25 +439,25 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* Our Team */}
-            <section className="xl:min-h-[70vh] bg-[#0A0E22] pb-[5rem] pt-[5rem] sm:pb-[6rem] sm:pt-[6rem]">
+            <section className="bg-[#0A0E22] pb-[3rem] pt-[1rem] sm:pb-[6rem] sm:pt-[1rem]">
 
                 <Wrapper both>
 
                     <div className="flex flex-col gap-y-[3.5rem]">
 
-                    <div className="mx-auto mb-12 flex flex-col items-center space-y-[1.5rem] text-center">
+                        <div className="mx-auto mb-12 flex flex-col items-center space-y-[1.5rem] text-center">
 
                             <TitleText
                                 text="A Dedicated Team Of Professionals"
-                            fontWeight="interxbold" size='text-[2rem] sm:text-[2.2rem] lg:text-[2.5rem]'
-                            className="w-full max-w-3xl"
-                        />
+                                fontWeight="interxbold" size='text-[2rem] sm:text-[2.2rem] lg:text-[2.5rem]'
+                                className="w-full max-w-3xl"
+                            />
 
-                    </div>
+                        </div>
 
                         <div className="full-service grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-4">
 
-                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:pe-[2rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:pe-[2rem] xl:after:absolute xl:after:-right-5 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
                                 <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
                                     <Icon type="feather" name="check" />
                                 </div>
@@ -399,7 +470,7 @@ const NodeStreamsPage = ({ }) => {
 
                             </div>
 
-                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:-right-5 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
                                 <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
                                     <Icon type="feather" name="check" />
                                 </div>
@@ -412,12 +483,12 @@ const NodeStreamsPage = ({ }) => {
 
                             </div>
 
-                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:-right-5 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
                                 <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
                                     <Icon type="feather" name="check" />
                                 </div>
                                 <TitleText
-                                    text="QUALITY ASSURANCE"
+                                    text="Quality Assurance"
                                     fontWeight="interbold" size='text-[1.25rem]'
                                 />
 
@@ -447,17 +518,15 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* Why choose */}
-            <section className="w-full bg-[#0A0E22] py-16 sm:py-20">
+            <section className="w-full bg-[#0A0E22] py-8 sm:py-6">
 
                 <Wrapper both>
-
-                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[3rem] pt-[1rem]', bottom: 'md:pb-[3rem] pb-[1rem]' }} />
 
                     <div className="mb-12 w-full max-w-4xl space-y-[2rem]">
 
                         <TitleText
                             text="Your success is our priority"
-                            fontWeight="interbold" size='text-[1.8rem] sm:text-[2rem] lg:text-[2.2rem]'
+                            fontWeight="interbold" size='text-2xl md:text-[2rem] xl:text-[2.2rem] lg:text-[1.8rem]'
                         />
 
                     </div>
@@ -478,20 +547,18 @@ const NodeStreamsPage = ({ }) => {
 
                     </div>
 
-                    <Divider show={false} padding={{ enable: true, top: 'md:pt-[2rem]', bottom: 'md:pb-[2rem]' }} />
-
                 </Wrapper>
 
             </section>
 
             {/* Let's build */}
-            <section className='section min-h-[520px] bg-center bg-cover bg-no-repeat px-5 py-16 sm:min-h-[592px]' style={{ backgroundImage: `url("../../../images/assets/bg@work.webp")` }}>
+            <section className='section xl:min-h-[520px] bg-center bg-cover bg-no-repeat px-5 md:py-16 py-8  min-h-[292px]' style={{ backgroundImage: `url("../../../images/assets/bg@work.webp")` }}>
 
                 <div className='flex h-full flex-col items-center justify-center space-y-[2rem] sm:space-y-[3.5rem]'>
 
                     <div className=''>
                         <div className='mx-auto w-full max-w-[600px] space-y-[1.5rem] text-center sm:space-y-[2.5rem]'>
-                            <h2 className='font-interxbold text-[2rem] leading-tight text-color-white sm:text-[2.5rem] lg:text-[3.125rem]'>Let’s help build your next product or solution</h2>
+                            <h2 className='font-interxbold text-2xl leading-tight text-color-white sm:text-[2.5rem] lg:text-[3.125rem]'>Let’s help build your next product or solution</h2>
                             <p className='font-inter text-base text-color-white sm:text-lg'>With our expertise and competence, we’re confident that, working with us, your next product / solution will see the light of day.</p>
                         </div>
                     </div>
@@ -511,12 +578,12 @@ const NodeStreamsPage = ({ }) => {
                                 weight: 'bold'
                             }}
                             url=""
-                            onClick={(e) => { toggleShow(e) }}
+                            onClick={(e) => { goTo('/contact') }}
                         />
                         <div className="flex justify-center items-center gap-5 w-full">
-                            <Link href="" className='relative text-[#9EA6ED] font-interxbold text-[1.09rem]'>
-                                <span className='font-interbold text-[1.09rem]'>More Works</span>
-                                <Icon type='feather' name='arrow-right' size={18} className="absolute top-[2px] ml-2" />
+                            <Link href="/projects" className='relative text-[#9EA6ED] text-[1.09rem]'>
+                                <span className='font-interbold text-[1.09rem] font-interxbold '>More Works</span>
+                                <Icon type='polio' name='fast-arrow-right' size={22} className="absolute top-1 ml-2" />
                             </Link>
 
                         </div>
@@ -532,14 +599,6 @@ const NodeStreamsPage = ({ }) => {
                 <Faqs />
             </section>
 
-
-            <GetStartedModal
-                show={show}
-                flattened={true}
-                title={`Verification`}
-                closeModal={toggleShow}
-                size="xxlg"
-            />
         </>
     )
 };

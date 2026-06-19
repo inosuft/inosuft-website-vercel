@@ -188,12 +188,12 @@ const TerraswitchPage = () => {
                 <img
                   src="/images/assets/bg@terra-5.webp"
                   alt="Terraswitch dashboard flow"
-                  className="h-full w-full rounded-[20px] object-cover md:h-[386px]"
+                  className="h-full w-full rounded-[20px] object-cover md:h-[420px]"
                 />
               </div>
             </Tilt3D>
 
-            <div className="h-fit w-full rounded-[16px] xl:h-[386px] bg-[#03133B] pl-8 p-5">
+            <div className="h-fit w-full rounded-[16px] xl:min-h-[386px] bg-[#03133B] pl-8 p-5">
 
               <div className='mb-8 md:my-6'>
                 <p className={'font-intermedium text-base leading-[1.095] tracking-[-0.36px] text-[#3257B8]'}>Challenges</p>

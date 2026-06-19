@@ -56,11 +56,11 @@ const ContactForm = () => {
                   onClick={(e: any) => { }}
                 />
                 <div className="flex justify-center items-center gap-5 w-full">
-                  <a href="mailto:hello@inosuft.com" className='relative text-[#9CACD3] font-intersemibold text-[1.09rem]'>
+                  <a href="mailto:hello@inosuft.com" className='relative text-[#9CACD3] text-[1.09rem]'>
                     <Icon type='feather' name='mail' size={18} className="absolute top-[2px] mr-2" />
                     <span className='font-intersemibold text-[13px]'>hello@inosuft.com</span>
                   </a>
-                  <a href="tel:+2348137031202" className='relative text-[#9CACD3] font-intersemibold text-[1.09rem]'>
+                  <a href="tel:+2348137031202" className='relative text-[#9CACD3] text-[1.09rem]'>
                     <Icon type='feather' name='phone' size={18} className="absolute top-[2px] mr-2" />
                     <span className='font-intersemibold text-[13px]'>+2348137031202</span>
                   </a>
@@ -75,7 +75,7 @@ const ContactForm = () => {
 
             </div>
 
-            <div className='md:py-12 xl:block grid grid-cols-2'>
+            <div className='md:py-12 xl:block grid grid-cols-1'>
               <div className='space-y-[1rem] xl:mb-0 lg:mb-0 md:mb-0 mb-12'>
                 <TitleText
                   text="Have a project to discuss?"
@@ -87,16 +87,13 @@ const ContactForm = () => {
                 <div className="flex xl:flex-row flex-col xl:items-center gap-5">
 
                   <div>
-                    <div className={`bg-no-repeat bg-cover bg-center rounded-[6px] w-[65px] h-[87px] rounded-[6px]`} style={{ backgroundImage: `url('../../../images/assets/img@ceo.webp')` }}></div>
-                  </div>
-
-                  <div>
-                    <TitleText text={'Oluwatobi Immanuel'} fontWeight='intersemibold' size='text-[1.1rem]' />
-                    <p className="font-intermedium text-[15px] text-white/50 mb-1">Founder</p>
+                    <p className="text-white ">
+                      <Icon type='feather' name='copy' className='mr-1' />
+                      <span className='underline font-inter text-sm '>+234813701202</span>
+                    </p>
                     <p className="text-white ">
                       <Icon type='feather' name='copy' className='mr-1' />
                       <span className='underline font-inter text-sm '>Hello@immanuel.inosuft.com</span>
-
                     </p>
                   </div>
 
@@ -114,15 +111,13 @@ const ContactForm = () => {
                 <div className="flex xl:flex-row flex-col xl:items-center gap-5">
 
                   <div>
-                    <div className={`bg-no-repeat bg-cover bg-center rounded-[6px] w-[65px] h-[87px] rounded-[6px]`} style={{ backgroundImage: `url('../../../images/assets/img@ceo.webp')` }}></div>
-                  </div>
-
-                  <div>
-                    <TitleText text={'Adediran Kayode'} fontWeight='intersemibold' size='text-[1.1rem]' />
-                    <p className="font-intermedium text-[15px] text-white/50 mb-1">Chief Executive Officer</p>
                     <p className="text-white ">
                       <Icon type='feather' name='copy' className='mr-1' />
-                      <span className='underline font-inter text-sm '>Hello@kayode.inosuft.com</span>
+                      <span className='underline font-inter text-sm '>+2347043610278</span>
+                    </p>
+                    <p className="text-white ">
+                      <Icon type='feather' name='copy' className='mr-1' />
+                      <span className='underline font-inter text-sm '>@stephenadediran.dev@gmail.com</span>
 
                     </p>
                   </div>
