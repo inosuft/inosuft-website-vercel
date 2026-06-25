@@ -46,7 +46,10 @@ const Footer = (_props: IFooter) => {
                     About
                   </Link>
                   <Link href="/projects" className="block font-inter text-[16px] text-[#ACBBE0]">
-                    Products
+                    Works
+                  </Link>
+                  <Link href="/aidlc" className="block font-inter text-[16px] text-[#ACBBE0]">
+                    AIDLC
                   </Link>
                   <Link href="/blog" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Blogs

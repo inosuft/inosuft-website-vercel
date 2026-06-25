@@ -45,11 +45,11 @@ const NodeStreamsPage = ({ }) => {
 
                         <div className="mt-[1rem] min-h-[60vh] w-full space-y-[0.5rem] py-8 sm:py-12">
 
-                            <HeadingReveal text="Innovation And " className="mx-auto w-full max-w-[550px] text-center font-interbold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
+                            <HeadingReveal text="Innovation, Intelligence And " className="mx-auto w-full max-w-[800px] text-center font-interbold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
                             <HeadingReveal text="Digital Experiences" className="mx-auto w-full max-w-[750px] text-center font-interbold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
 
                             <Reveal delay={0.8} id="subcap" className="mx-auto my-8 w-full max-w-3xl px-2 sm:my-10">
-                                <p className="text-center font-inter sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">We’re a strategic technology company crafting & innovating valuable digital solutions to help businesses grow.</p>
+                                <p className="text-center font-inter sm:text-[15px] md:text-[1.1rem] text-color-white max-w-[710px] w-full mx-auto">We are a strategic technology partner delivering human-guided AI and scalable solutions that help businesses grow with confidence.</p>
                             </Reveal>
 
                             <Reveal delay={1} className="text-center mb-12">
@@ -75,9 +75,9 @@ const NodeStreamsPage = ({ }) => {
 
                             <div className="mb-12 grid grid-cols-1 gap-6 text-center md:grid-cols-1 xl:grid-cols-3 xl:gap-x-[2rem]">
 
-                                <ServiceCard title="Design" description="Human centered. Business-aware. Impacted-focused" image="../.../../images/assets/bg@design.webp" isRelative />
-                                <ServiceCard title="Software" description="Built to scale. Engineered to perform" image="../../../images/assets/bg@software.webp" />
-                                <ServiceCard title="Consulting" description="Bridging the gap between raw ideas and a scalable profuct" image="../.../../images/assets/bg@design.webp" isRelative />
+                                <ServiceCard title="Design" description="Human-centered. Business-aware. Intelligence-enabled." image="../.../../images/assets/bg@design.webp" isRelative />
+                                <ServiceCard title="Software" description="Built to scale. Intelligence built in." image="../../../images/assets/bg@software.webp" />
+                                <ServiceCard title="Consulting" description="From business vision to scalable execution." image="../.../../images/assets/bg@design.webp" isRelative />
 
                             </div>
 
@@ -264,7 +264,7 @@ const NodeStreamsPage = ({ }) => {
                     <div className="mb-12 ">
 
                         <TitleText
-                            text="Discover how we're driving change through innovative projects, strong partnerships, and measurable outcomes"
+                            text="Explore how we combine strategic thinking, human-governed AI, and strong partnerships to deliver innovative projects with measurable business impact."
                             fontWeight="interbold" size='text-[1.3rem] sm:text-[2rem] lg:text-[2.2rem]' className=""
                         />
 
