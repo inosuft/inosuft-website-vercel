@@ -45,7 +45,7 @@ const NodeStreamsPage = ({ }) => {
 
                         <div className="mt-[1rem] min-h-[60vh] w-full space-y-[0.5rem] py-8 sm:py-12">
 
-                            <HeadingReveal text="Innovation, Intelligence And " className="mx-auto w-full max-w-[800px] text-center font-interbold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
+                            <HeadingReveal text="Innovation, Intelligence &" className="mx-auto w-full max-w-[850px] text-center font-interbold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
                             <HeadingReveal text="Digital Experiences" className="mx-auto w-full max-w-[750px] text-center font-interbold text-[1.7rem] leading-none tracking-tighter text-white sm:text-[2.7rem] md:text-[3.4rem] lg:text-[4.6rem]"></HeadingReveal>
 
                             <Reveal delay={0.8} id="subcap" className="mx-auto my-8 w-full max-w-3xl px-2 sm:my-10">
@@ -413,7 +413,7 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* What clients say */}
-            <section className="min-h-[60vh] bg-[#0A0E22] pb-[6rem] pt-[5rem] sm:pb-[8rem] sm:pt-[6rem] lg:pb-[5rem]">
+            <section className="min-h-[60vh] bg-[#0A0E22] pb-[6rem] pt-[5rem] sm:pb-[8rem] sm:pt-[6rem] lg:pb-[5rem] hidden">
 
                 <div className="flex flex-col gap-y-[3.5rem]">
 
@@ -518,7 +518,7 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* Why choose */}
-            <section className="w-full bg-[#0A0E22] py-8 sm:py-6">
+            <section className="w-full bg-[#0A0E22] py-8 sm:py-6 hidden">
 
                 <Wrapper both>
 

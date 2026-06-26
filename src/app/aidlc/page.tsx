@@ -195,15 +195,12 @@ const AidlcPage = () => {
                     <div className="relative pb-16 sm:pb-20 lg:pb-24">
                         <div className="grid gap-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(260px,0.8fr)] lg:items-end">
                             <div className="space-y-7">
-                                <p className="font-interbold text-[0.8rem] uppercase tracking-[0.24em] text-[#74D5F6] sm:text-[0.9rem] sm:tracking-[0.35em]">
-                                    Overview
-                                </p>
                                 <div className="space-y-5">
                                     <h1 className="max-w-4xl font-interbold text-[2.1rem] leading-[1.02] tracking-[-0.04em] text-white sm:text-[3.6rem] lg:text-[5.1rem]">
-                                        How We Build with <span className="bg-[linear-gradient(90deg,_#74D5F6_0%,_#C559FF_100%)] bg-clip-text text-transparent">AIDLC</span>
+                                        How we deliver with <span className="bg-[linear-gradient(90deg,_#74D5F6_0%,_#C559FF_100%)] bg-clip-text text-transparent">AIDLC</span>
                                     </h1>
                                     <p className="max-w-3xl font-inter text-[1rem] leading-[1.85] text-[#D5DDF0] sm:text-[1.15rem] sm:leading-[1.9]">
-                                        AIDLC is Inosuft&apos;s AI-assisted product delivery process. It helps us move from raw ideas and
+                                        AIDLC is Inosuft&apos;s agentic product delivery process. It helps us move from raw ideas and
                                         business requirements to production-ready software faster and with more structure, while keeping
                                         human review and client approval at the points that matter most.
                                     </p>
@@ -224,17 +221,7 @@ const AidlcPage = () => {
                                 </div>
                             </div>
 
-                            <div className="rounded-[24px] border border-white/10 bg-white/5 p-5 shadow-[0_20px_80px_rgba(0,0,0,0.35)] backdrop-blur-sm sm:p-7">
-                                <div className="space-y-5">
-                                    <p className="font-interbold text-[0.78rem] uppercase tracking-[0.22em] text-[#8E9BC2] sm:text-[0.82rem] sm:tracking-[0.32em]">
-                                        Client guide
-                                    </p>
-                                    <p className="font-inter text-[1rem] leading-[1.9] text-[#D5DDF0]">
-                                        This page explains what AIDLC means for clients, where reviews happen, and how Inosuft keeps
-                                        speed, quality, and accountability balanced throughout delivery.
-                                    </p>
-                                </div>
-                            </div>
+                            
                         </div>
 
                         <div className="mt-12 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
