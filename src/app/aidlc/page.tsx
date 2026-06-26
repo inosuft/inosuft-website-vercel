@@ -1,12 +1,19 @@
 'use client'
 
 import Link from 'next/link'
+import type { MouseEvent } from 'react'
 import Wrapper from '@/components/ui/Wrapper'
 import { aidlcOutputs, benefitCards, journeyStages, roadmapPhases, statCards, valueChecks } from '@/_data/seed'
 import Icon from '@/components/partials/icons/Icon'
+import helper from '@/utils/helper.util'
 
 
 const AIDLCPage = () => {
+    const handleSectionLinkClick = (e: MouseEvent<HTMLAnchorElement>, id: string) => {
+        e.preventDefault()
+        helper.scrollTo(id)
+    }
+
     return (
         <main className="bg-[#01091E] text-white">
             <section className="xl:min-h-screen lg:min-h-[50vh] md:min-h-[60vh] min-h-screen flex items-center overflow-hidden pt-[7.5rem] sm:pt-[9rem]">
@@ -33,6 +40,7 @@ const AIDLCPage = () => {
                                     </Link>
                                     <Link
                                         href="#journey"
+                                        onClick={(e) => handleSectionLinkClick(e, 'journey')}
                                         className="inline-flex min-h-[54px] w-full items-center justify-center rounded-[8px] border border-white/15 bg-white/5 px-7 text-center font-intermedium text-[0.95rem] text-white transition-colors duration-200 hover:bg-white/10 sm:w-auto"
                                     >
                                         See the Delivery Journey
@@ -68,7 +76,7 @@ const AIDLCPage = () => {
 
             </section>
 
-            <section id="what" className="py-16 sm:py-20 lg:py-24">
+            <section id="what" className="scroll-mt-28 py-16 sm:scroll-mt-32 sm:py-20 lg:py-24">
                 <Wrapper both>
                     <div className="mx-auto max-w-5xl">
                         <div className="space-y-6">
@@ -108,7 +116,7 @@ const AIDLCPage = () => {
                 </Wrapper>
             </section>
 
-            <section id="journey" className="bg-[#061126] py-16 sm:py-20 lg:py-24">
+            <section id="journey" className="scroll-mt-28 bg-[#061126] py-16 sm:scroll-mt-32 sm:py-20 lg:py-24">
                 <Wrapper both>
                     <div className="mx-auto max-w-5xl">
                         <div className="max-w-4xl space-y-6">
@@ -145,7 +153,7 @@ const AIDLCPage = () => {
                 </Wrapper>
             </section>
 
-            <section id="reviews" className="py-16 sm:py-20 lg:py-24">
+            <section id="reviews" className="scroll-mt-28 py-16 sm:scroll-mt-32 sm:py-20 lg:py-24">
                 <Wrapper both>
                     <div className="mx-auto max-w-5xl">
                         <div className="space-y-6">
@@ -228,7 +236,7 @@ const AIDLCPage = () => {
                 </Wrapper>
             </section>
 
-            <section id="timeline" className="py-16 sm:py-20 lg:py-24">
+            <section id="timeline" className="scroll-mt-28 py-16 sm:scroll-mt-32 sm:py-20 lg:py-24">
                 <Wrapper both>
                     <div className="mx-auto max-w-5xl">
                         <div className="space-y-6">
