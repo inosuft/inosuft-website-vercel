@@ -30,7 +30,7 @@ const ImageTextDesc: FC<IImageTextDesc> = ({ gap, title, desc, image, imageBg })
 
                 <TitleText
                     text={title ? title : ''}
-                    fontWeight='hostgro-xbold'
+                    fontWeight='interxbold'
                     size={`text-[1.45rem] sm:text-[1.6rem] lg:text-[1.8rem]`}
                     className='text-color-white leading-tight'
                 />

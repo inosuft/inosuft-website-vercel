@@ -10,8 +10,8 @@ const Footer = (_props: IFooter) => {
   return (
     <footer className="bg-[#0A0E22] text-white">
       <Wrapper both>
-        <div className="mx-auto max-w-[1440px] pb-[56px] pt-[3rem] lg:pb-[5rem] lg:pt-[4.5rem]">
-          <div className="grid gap-[44px] lg:grid-cols-[316px_1fr] lg:gap-[189px]">
+        <div className="mx-auto max-w-[1440px] pb-[3.5rem] pt-[3rem] lg:pb-[5rem] lg:pt-[4.5rem]">
+          <div className="flex gap-[44px] justify-between lg:gap-[189px]">
             <div>
               <img
                 src="/images/assets/logo-white.svg"
@@ -20,8 +20,8 @@ const Footer = (_props: IFooter) => {
               />
             </div>
 
-            <div className="grid gap-[36px] md:grid-cols-3 md:gap-[48px]">
-              <div>
+            <div className="grid gap-[36px] md:grid-cols-2 md:gap-[48px]">
+              {/* <div>
                 <h3 className="font-interbold text-[20px] text-white">Services</h3>
                 <div className="mt-[22px] space-y-[18px] lg:mt-[31px] lg:space-y-[27px]">
                   <Link href="/services" className="block font-inter text-[16px] text-[#ACBBE0]">
@@ -34,14 +34,14 @@ const Footer = (_props: IFooter) => {
                     Download Brochure
                   </Link>
                 </div>
-              </div>
+              </div> */}
 
               <div>
                 <h3 className="font-interbold text-[20px] text-white">Explore</h3>
                 <div className="mt-[22px] space-y-[18px] lg:mt-[31px] lg:space-y-[27px]">
-                  <Link href="/services" className="block font-inter text-[16px] text-[#ACBBE0]">
+                  {/* <Link href="/services" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Services
-                  </Link>
+                  </Link> */}
                   <Link href="/about" className="block font-inter text-[16px] text-[#ACBBE0]">
                     About
                   </Link>
@@ -51,9 +51,9 @@ const Footer = (_props: IFooter) => {
                   <Link href="/aidlc" className="block font-inter text-[16px] text-[#ACBBE0]">
                     AIDLC
                   </Link>
-                  <Link href="/blog" className="block font-inter text-[16px] text-[#ACBBE0]">
+                  {/* <Link href="/blog" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Blogs
-                  </Link>
+                  </Link> */}
                   <Link href="/contact" className="block font-inter text-[16px] text-[#ACBBE0]">
                     Contact
                   </Link>
@@ -64,10 +64,10 @@ const Footer = (_props: IFooter) => {
                 <h3 className="font-interbold text-[20px] text-white">Say Hello</h3>
                 <div className="mt-[22px] space-y-[18px] lg:mt-[31px] lg:space-y-[27px]">
                   <a
-                    href="tel:+2348137031202"
+                    href="tel:+2349025137399"
                     className="block font-inter text-[16px] text-[#ACBBE0]"
                   >
-                    Line: +234 813 703 1202
+                    Line: +234 902 513 7399
                   </a>
                   <a
                     href="mailto:hello@inosuft.com"
@@ -108,20 +108,8 @@ const Footer = (_props: IFooter) => {
 
       <div className="border-t border-[#151F52]">
         <Wrapper both>
-          <div className="mx-auto flex max-w-[1440px] flex-col gap-[16px] py-[28px] font-inter text-[14px] leading-[1.635] text-[#ACBBE0] lg:flex-row lg:items-center lg:justify-between lg:py-[36px]">
-            <p>{`Copyright @${year}, Inosuft Technologies.`}</p>
-            <Link href="/" className="text-[#ACBBE0]">
-              Privacy Policy
-            </Link>
-            <Link href="/" className="text-[#ACBBE0]">
-              Term of Use
-            </Link>
-            <Link href="/" className="text-[#ACBBE0]">
-              Cookies Policy
-            </Link>
-            <Link href="/" className="text-[#ACBBE0]">
-              Manage Cookies
-            </Link>
+          <div className="mx-auto flex max-w-[1440px] justify-center gap-[16px] py-[28px] font-inter text-[14px] leading-[1.635] text-[#ACBBE0] lg:py-[36px]">
+            <p className='text-center'>{`Copyright @${year}, Inosuft Technologies.`}</p>
           </div>
         </Wrapper>
       </div>

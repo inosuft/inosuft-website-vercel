@@ -288,14 +288,14 @@ const NodeStreamsPage = ({ }) => {
                         <div>
                             <Tilt3D className='w-full' maxTilt={6}>
 
-                                <div className="flex flex-col gap-5 min-h-[260px] w-full justify-center rounded-[1.314rem] bg-[#151E4B] p-14 transition-transform duration-300 group-hover:-translate-y-1 md:min-h-[17rem] lg:min-h-[25rem] xl:min-h-[64.6vh]">
+                                <div className="flex flex-col gap-5 min-h-[260px] w-full justify-center rounded-[1.314rem] bg-[#151E4B] md:p-14 p-8 transition-transform duration-300 group-hover:-translate-y-1 md:min-h-[17rem] lg:min-h-[25rem] xl:min-h-[64.6vh]">
 
                                     <TitleText text='LIKE WHAT YOU SEE?' size="md:text-[3.25rem] text-[1.8rem]" fontWeight="interbold" className="max-w-[300px] w-full text-start leading-tight" />
                                     <p className="font-inter text-base text-white/80 max-w-[420px] w-full">Explore our portfolio and discover what we can achieve for you. Let’s create something extraordinary together.</p>
 
-                                    <div className="flex items-center gap-4">
+                                    <div className="md:flex items-center gap-4">
 
-                                        <Link href='/projects' className="w-[236px] h-[58px] px-5 rounded-[7px] flex items-center justify-between bg-[linear-gradient(85.39deg,_#981CFA_3.03%,_#03CEDB_110.78%)]">
+                                        <Link href='/projects' className="md:w-[236px] w-full h-[58px] px-5 rounded-[7px] flex items-center md:justify-between bg-[linear-gradient(85.39deg,_#981CFA_3.03%,_#03CEDB_110.78%)] md:mb-0 mb-6">
 
                                             <div className="flex items-center">
 
@@ -328,7 +328,7 @@ const NodeStreamsPage = ({ }) => {
 
                                             </div>
 
-                                            <span className="font-intersemibold text-lg text-white">LET'S TALK</span>
+                                            <span className="font-intersemibold md:text-lg text-white md:pl-0 pl-5">LET'S TALK</span>
 
                                         </Link>
 
@@ -338,7 +338,7 @@ const NodeStreamsPage = ({ }) => {
                                             size="lg"
                                             block={false}
                                             loading={false}
-                                            className="form-button min-w-[160px] font-intersemibold text-lg text-white"
+                                            className="form-button md:min-w-[160px] min-w-full font-intersemibold text-lg text-white"
                                             text={{
                                                 label: `SEE WORKS`,
                                                 size: 14,
@@ -364,7 +364,7 @@ const NodeStreamsPage = ({ }) => {
                             size="lg"
                             block={false}
                             loading={false}
-                            className="form-button min-w-[210px] text-white mx-auto"
+                            className="form-button md:min-w-[210px] min-w-full text-white mx-auto"
                             text={{
                                 label: `Reach Out`,
                                 size: 14,
@@ -457,9 +457,9 @@ const NodeStreamsPage = ({ }) => {
 
                         <div className="full-service grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-4">
 
-                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:pe-[2rem] xl:after:absolute xl:after:-right-5 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
-                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
-                                    <Icon type="feather" name="check" />
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:pe-[2rem] xl:after:absolute xl:after:-right-5 xl:after:top-1/2 xl:after:h-64 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[linear-gradient(85.39deg,_#981CFA_3.03%,_#03CEDB_110.78%)] mb-4`}>
+                                    <Icon type="feather" name="check" size={15} />
                                 </div>
                                 <TitleText
                                     text="Results driven"
@@ -470,9 +470,9 @@ const NodeStreamsPage = ({ }) => {
 
                             </div>
 
-                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:-right-5 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
-                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
-                                    <Icon type="feather" name="check" />
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:-right-5 xl:after:top-1/2 xl:after:h-64 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[linear-gradient(85.39deg,_#981CFA_3.03%,_#03CEDB_110.78%)] mb-4`}>
+                                    <Icon type="feather" name="check" size={15} />
                                 </div>
                                 <TitleText
                                     text="Experienced Talent"
@@ -483,29 +483,29 @@ const NodeStreamsPage = ({ }) => {
 
                             </div>
 
-                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:-right-5 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
-                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
-                                    <Icon type="feather" name="check" />
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:-right-5 xl:after:top-1/2 xl:after:h-64 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[linear-gradient(85.39deg,_#981CFA_3.03%,_#03CEDB_110.78%)] mb-4`}>
+                                    <Icon type="feather" name="check" size={15} />
                                 </div>
                                 <TitleText
                                     text="Quality Assurance"
                                     fontWeight="interbold" size='text-[1.25rem]'
                                 />
 
-                                <p className="text-center font-interlight sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Pixel-perfect execution is our standard. Rigorous testing and adherence to the highest industry benchmarks. </p>
+                                <p className="text-center font-interlight sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">We take nothing for granted. Pixel-perfect execution is our standard. Rigorous testing and adherence to the highest industry benchmarks. </p>
 
                             </div>
 
-                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-52 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
-                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[#D66EF3] mb-4`}>
-                                    <Icon type="feather" name="check" />
+                            <div className="relative flex flex-col items-center justify-center gap-3 px-4 xl:px-[2rem] xl:after:absolute xl:after:right-0 xl:after:top-1/2 xl:after:h-64 xl:after:w-px xl:after:-translate-y-1/2 xl:after:border xl:after:border-dashed xl:after:border-[#1E3982] xl:last:after:hidden">
+                                <div className={`flex items-center justify-center h-[2.18rem] w-[2.18rem] rounded-md bg-[linear-gradient(85.39deg,_#981CFA_3.03%,_#03CEDB_110.78%)] mb-4`}>
+                                    <Icon type="feather" name="check" size={15} />
                                 </div>
                                 <TitleText
                                     text="Post-Launch Support "
                                     fontWeight="interbold" size='text-[1.25rem]'
                                 />
 
-                                <p className="text-center font-interlight sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Our partnership extends beyond launch. We provide responsive, comprehensive aftercare, ensuring your product continues. </p>
+                                <p className="text-center font-interlight sm:text-[15px] md:text-base text-color-white max-w-[310px] w-full mx-auto">Our partnership extends beyond launch. We provide comprehensive, responsive, comprehensive aftercare, ensuring the continuity of your product. </p>
 
                             </div>
 

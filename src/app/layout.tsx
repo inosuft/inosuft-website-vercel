@@ -62,7 +62,7 @@ export default function RootLayout({
             >
                 <Suspense fallback={<></>}>
                     <AppState>
-                        <Snow3DOverlay />
+                        {/* <Snow3DOverlay /> */}
                         <Navbar
                             className="max-h-[84px]"
                             links={[
@@ -86,10 +86,10 @@ export default function RootLayout({
                                     name: 'contact', label: 'Contact', url: '/contact',
 
                                 },
-                                {
-                                    name: 'blog', label: 'Blog', url: '/blog',
+                                // {
+                                //     name: 'blog', label: 'Blog', url: '/blog',
 
-                                },
+                                // },
 
                             ]}
                         />

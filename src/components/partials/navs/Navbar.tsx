@@ -83,7 +83,7 @@ const Navbar = (props: INavbar) => {
 
                         {/* Logo */}
                         <div className="logo flex-shrink-0">
-                            <Logo width={96} height={40} className="h-auto w-[96px] sm:w-[109px]" />
+                            <Logo width={116} height={40} className="h-auto w-[96px] sm:w-[109px]" />
                         </div>
 
                         {/* Desktop Navigation Links - Centered */}
@@ -126,7 +126,7 @@ const Navbar = (props: INavbar) => {
                                 text={{
                                     label: `Get In Touch`,
                                     size: 14,
-                                    weight: 'semibold'
+                                    weight: 'semibold',
                                 }}
                                 onClick={(e) => { goTo('/contact')}}
                             />

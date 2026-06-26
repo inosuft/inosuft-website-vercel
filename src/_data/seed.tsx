@@ -159,6 +159,184 @@ export const projectAvatars = [
     { name: 'vivek', avatar: 'https://storage.googleapis.com/pacitude-buckets/vivek.png' },
 ]
 
+export const journeyStages = [
+    {
+        number: '01',
+        title: 'You share your idea, problem, or project requirements',
+        description:
+            'You can send written notes, briefs, documents, call summaries, screenshots, or workflow explanations. We gather what you already have instead of forcing you into one rigid format.',
+        tag: 'Client input',
+    },
+    {
+        number: '02',
+        title: 'We turn your input into structured product documents',
+        description:
+            'Using AI-assisted analysis, we create requirement summaries, user stories, scope notes, assumptions, and implementation-ready documentation.',
+        tag: 'Inosuft + AI',
+    },
+    {
+        number: '03',
+        title: 'Our team reviews and corrects the documents',
+        description:
+            'Before development begins, our product and engineering team checks for gaps, contradictions, missing business logic, and unclear details.',
+        tag: 'Human review',
+    },
+    {
+        number: '04',
+        title: 'We choose the right technology approach',
+        description:
+            'We decide what stack, architecture, and delivery setup best suits your product, timeline, complexity, and future scale.',
+        tag: 'Strategy',
+    },
+    {
+        number: '05',
+        title: 'Approved documents become build instructions',
+        description:
+            'We convert the product documents into structured prompts and task packs that our internal development agents and engineers can execute against.',
+        tag: 'Execution prep',
+    },
+    {
+        number: '06',
+        title: 'The product is developed, tested, and reviewed internally',
+        description:
+            'AI helps accelerate implementation and test generation, while our human team reviews code, checks logic, and validates quality before anything reaches you for UAT.',
+        tag: 'Build + QA',
+    },
+    {
+        number: '07',
+        title: 'You review the product during UAT',
+        description:
+            'You validate whether the product behaves as expected in business terms. This is where you confirm workflows, business rules, and user experience direction.',
+        tag: 'Client UAT',
+    },
+    {
+        number: '08',
+        title: 'Feedback is resolved and revalidated',
+        description:
+            'We apply fixes, retest what changed, and make sure feedback is properly addressed before final release approval.',
+        tag: 'Fix loop',
+    },
+    {
+        number: '09',
+        title: 'Your product is prepared for and moved to production',
+        description:
+            'Once approval is complete, we handle final release preparation and move the product into production through a controlled launch process.',
+        tag: 'Launch',
+    },
+]
+
+export const roadmapPhases = [
+    {
+        weeks: 'Weeks 1-2',
+        phase: 'Phase 1',
+        status: 'Foundation & documentation',
+        items: [
+            'Requirement intake, documentation generation, human correction',
+            'Scope clarification, user stories, and product-definition assets',
+            'Technology and build-planning decisions',
+        ],
+    },
+    {
+        weeks: 'Weeks 3-15',
+        phase: 'Phase 2',
+        status: 'Build & validation',
+        items: [
+            'Development execution begins',
+            'AI-assisted implementation and test generation',
+            'Internal code review, QA validation, and UAT readiness',
+        ],
+    },
+    {
+        weeks: 'Weeks 15-18',
+        phase: 'Phase 3',
+        status: 'UAT to production',
+        items: [
+            'Client UAT and structured feedback intake',
+            'Feedback resolution and final review',
+            'Production release preparation and launch',
+        ],
+    },
+]
+
+export const aidlcOutputs = [
+    {
+        number: '01',
+        title: 'Structured requirement documents',
+        description:
+            'Clear product and scope artifacts that translate your idea into delivery-ready form.',
+    },
+    {
+        number: '02',
+        title: 'Transparent review checkpoints',
+        description:
+            'You know when and why approvals are needed, instead of being brought in only after something is already built.',
+    },
+    {
+        number: '03',
+        title: 'Faster iteration loops',
+        description:
+            'AI helps compress the time between documentation, implementation, internal review, and feedback resolution.',
+    },
+    {
+        number: '04',
+        title: 'A better delivery experience',
+        description:
+            'Your product is built with more structure, more visibility, and better quality control across the lifecycle.',
+    },
+]
+
+export const benefitCards = [
+    {
+        number: '01',
+        title: 'You get clearer project definition',
+        description:
+            'We convert your raw ideas, notes, files, and conversations into structured development documents before code work begins.',
+    },
+    {
+        number: '02',
+        title: 'You see reviews at the right moments',
+        description:
+            'You are not asked to validate technical details too early, but you do review the right outputs when they matter for business alignment and UAT.',
+    },
+    {
+        number: '03',
+        title: 'You get a traceable build process',
+        description:
+            'Every stage of the project is monitored, documented, and reviewed, reducing confusion and making delivery more transparent.',
+    },
+]
+
+export const statCards = [
+    {
+        label: 'What you get',
+        value: 'Clarity first',
+        note: 'Your idea becomes structured documents before build begins',
+    },
+    {
+        label: 'How we build',
+        value: 'AI + experts',
+        note: 'Agents accelerate execution, humans keep quality and judgment in control',
+    },
+    {
+        label: 'Delivery path',
+        value: '9 stages',
+        note: 'From requirement intake to production release',
+    },
+    {
+        label: 'Typical roadmap',
+        value: '18 weeks',
+        note: 'Structured in 3 phases with approvals throughout',
+    },
+]
+
+export const valueChecks = [
+    'Requirement interpretation becomes clearer early',
+    'Development starts from better documentation',
+    'Feedback loops are more organized',
+    'Quality checks happen throughout the lifecycle',
+    'Your product is built with both AI speed and human accountability',
+]
+
 export {
     UIPrompts,
     collection,
