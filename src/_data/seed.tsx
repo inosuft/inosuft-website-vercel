@@ -63,7 +63,7 @@ export const customIndustries = ['CORPORATE', 'MANUFACTURING', 'REAL ESTATE', 'H
 
 export const approaches = [
     { icon: '../../../images/assets/icon@cone.webp', title: '1. Ideation', desc: "Stuck on the 'what if?' We don't just listen; we dive deep into your business needs, mapping pathways from raw ideas to market-ready solutions. " },
-    { icon: '../../../images/assets/icon@pill.webp', title: '2. Strategy', desc: "Growth isn't accidental. We engineer tailored strategies that transform your boldest goals into concrete, scalable realities. " },
+    { icon: '../../../images/assets/icon@pill.webp', title: '2. Strategy', desc: "Growth isn’t accidental. We combine strategic thinking, business intelligence, and human-guided AI to turn bold goals into concrete, scalable realities." },
     { icon: '../../../images/assets/icon@knot.webp', title: '3. Execution', desc: "Ideas are nothing without action. We build. Our expert teams move swiftly, delivering robust, high-fidelity products on time and on budget." },
     { icon: '../../../images/assets/icon@doughnut.webp', title: '4. Relationship', desc: "We're not just a vendor; we're your partner. Building strong, lasting relationships means unwavering support and transparent collaboration." }
 ]
