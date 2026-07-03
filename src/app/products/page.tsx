@@ -98,7 +98,7 @@ export default function ProductsPage() {
                             </div>
                         </div>
 
-                        <div className='xl:order-3 lg:order-3 md:order-3 order-4'>
+                        <div className='xl:order-3 lg:order-3 md:order-4 order-4'>
                             <h2 className={`font-intersemibold text-[28px] text-white tracking-[-0.5px] mb-4`}>ChezzAI — Where Chess Meets Intelligence</h2>
                             <div className="space-y-4">
                                 <p className={`font-inter base text-white/80 leading-relaxed`}>
@@ -121,7 +121,7 @@ export default function ProductsPage() {
                             </div>
                         </div>
 
-                        <Tilt3D maxTilt={7} className='xl:order-3 lg:order-4 md:order-4 order-3'>
+                        <Tilt3D maxTilt={7} className='xl:order-3 lg:order-4 md:order-3 order-3'>
                             <div className="md:h-[538px] h-[300px] md:w-full bg-[url('/images/assets/product-img.webp')] bg-cover bg-center bg-no-repeat rounded-[1.25rem] overflow-hidden"></div>
                         </Tilt3D>
 
@@ -130,7 +130,7 @@ export default function ProductsPage() {
                         </Tilt3D>
 
                         <div className='md:w-11/12 md:order-6 order-6'>
-                            <h2 className={`font-intersemibold text-[28px] text-white tracking-[-0.5px] mb-4`}>ChezzAI — Where Chess Meets Intelligence</h2>
+                            <h2 className={`font-intersemibold text-[28px] text-white tracking-[-0.5px] mb-4`}>Autonomous Space Operations & Intelligence System (ASOIS)</h2>
                             <div className="space-y-4">
                                 <p className={`font-inter base text-white/80 leading-relaxed`}>
                                     ASOIS, built by Inosuft Technologies, is an AI-native mission control and space intelligence platform designed to change that. It gives satellite operators, universities, aerospace startups, telecoms, and government agencies a smarter way to manage orbital assets without relying on disconnected tools, manual telemetry parsers, complex orbital calculations, or expensive proprietary mission-control systems.
