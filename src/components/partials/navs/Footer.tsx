@@ -11,8 +11,8 @@ const Footer = (_props: IFooter) => {
     <footer className="bg-[#0A0E22] text-white">
       <Wrapper both>
         <div className="mx-auto max-w-[1440px] pb-[3.5rem] pt-[3rem] lg:pb-[5rem] lg:pt-[4.5rem]">
-          <div className="flex gap-[44px] justify-between lg:gap-[189px]">
-            <div>
+          <div className="md:flex gap-[44px] justify-between lg:gap-[189px]">
+            <div className='md:mb-0 mb-8'>
               <img
                 src="/images/assets/logo-white.svg"
                 alt="Inosuft"

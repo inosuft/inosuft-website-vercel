@@ -22,6 +22,7 @@ import MarqueLogos from "@/components/app/MarqueLogos";
 import useGoTo from "@/hooks/useGoTo";
 import Tilt3D from "@/components/ui/Tilt3D";
 import UserAvatar from "@/components/ui/UserAvatar";
+import Badge from "@/components/partials/Badge/Badge";
 
 const NodeStreamsPage = ({ }) => {
 
@@ -382,7 +383,7 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* What to expect */}
-            <section className="min-h-screen bg-center bg-cover bg-no-repeat pb-[5rem] pt-[5rem] sm:pb-[6rem] md:pt-[3rem] lg:pb-[7rem]" style={{ backgroundImage: `url("../../../images/assets/bg@what.webp")` }}>
+            <section className="min-h-screen bg-center bg-cover bg-no-repeat pb-[5rem] pt-[5rem] sm:pb-[6rem] md:pt-[3rem] lg:pb-[7rem] bg-[url('/images/assets/bg@what.webp')]">
 
                 <Whatwedo />
 
@@ -439,20 +440,15 @@ const NodeStreamsPage = ({ }) => {
             </section>
 
             {/* Our Team */}
-            <section className="bg-[#0A0E22] pb-[3rem] pt-[1rem] sm:pb-[6rem] sm:pt-[1rem]">
+            <section className="bg-[#0A0E22] pb-[3rem] pt-[1rem] sm:pb-[6rem] sm:pt-[3rem] bg-[url('/images/assets/our-team-bg.webp')] bg-cover bg-center bg-no-repeat">
 
                 <Wrapper both>
 
                     <div className="flex flex-col gap-y-[3.5rem]">
 
-                        <div className="mx-auto mb-12 flex flex-col items-center space-y-[1.5rem] text-center">
-
-                            <TitleText
-                                text="A Dedicated Team Of Professionals"
-                                fontWeight="interxbold" size='text-[2rem] sm:text-[2.2rem] lg:text-[2.5rem]'
-                                className="w-full max-w-3xl"
-                            />
-
+                      <div className='flex flex-col items-center max-w-xl mx-auto space-y-[1.5rem] text-center md:pb-[5rem] pb-[2rem]'>
+                            {/* <Badge label="OUR TEAMS" type="brown" className="mb-4 w-fit" font={{ size: 16, weight: 'bold' }} /> */}
+                            <TitleText text="A Dedicated Team Of Professionals" fontWeight='interbold' className={'md:text-[2.7rem] leading-tight text-center'} />
                         </div>
 
                         <div className="full-service grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-4">

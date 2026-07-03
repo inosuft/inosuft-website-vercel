@@ -79,6 +79,10 @@ export default function RootLayout({
 
                                 },
                                 {
+                                    name: 'products', label: 'Products', url: '/products',
+
+                                },
+                                {
                                     name: 'aidlc', label: 'AIDLC', url: '/aidlc',
 
                                 },
