@@ -78,7 +78,7 @@ const NodeStreamsPage = ({ }) => {
 
                                 <ServiceCard title="Design" description="Human-centered. Business-aware. Intelligence-enabled." image="../.../../images/assets/bg@design.webp" isRelative />
                                 <ServiceCard title="Software" description="Built to scale. Intelligence built in." image="../../../images/assets/bg@software.webp" />
-                                <ServiceCard title="Consulting" description="From business vision to scalable execution." image="../.../../images/assets/bg@design.webp" isRelative />
+                                <ServiceCard title="Consulting" description="From business vision to scalable execution." image="../.../../images/assets/img@consulting.webp" isConsulting />
 
                             </div>
 
