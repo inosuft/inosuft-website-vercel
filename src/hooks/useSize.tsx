@@ -1,4 +1,3 @@
-import React, { useEffect, useState } from 'react'
 import { SizeType } from '../utils/types.util'
 
 interface IUseSize{
@@ -12,39 +11,6 @@ const useSize = (props: IUseSize) => {
         size,
         type = 'input'
     } = props;
-
-    const [h, setH] = useState<string>('')
-    const [w, setW] = useState<string>('')
-    const [sz, setSz] = useState<string>('')
-    const [pos, setPos] = useState<string>('')
-
-    useEffect(() => {
-
-        if(type === 'input'){
-            setH(setInputHeight())
-        }
-
-        if(type === 'filter'){
-            setH(setFilterHeight())
-        }
-
-        if(type === 'button'){
-            setH(setButtonHeight())
-        }
-
-        if(type === 'checkbox'){
-            setSz(setCheckSize())
-        }
-
-        if(type === 'input-icon'){
-            setPos(setIconPosition())
-        }
-
-        if(type === 'modal'){
-            setW(setModalWidth())
-        }
-
-    }, [size, type])
 
     const setInputHeight = () => {
 
@@ -305,6 +271,35 @@ const useSize = (props: IUseSize) => {
 
         return result;
 
+    }
+
+    let h = ''
+    let w = ''
+    let sz = ''
+    let pos = ''
+
+    if (type === 'input') {
+        h = setInputHeight()
+    }
+
+    if (type === 'filter') {
+        h = setFilterHeight()
+    }
+
+    if (type === 'button') {
+        h = setButtonHeight()
+    }
+
+    if (type === 'checkbox') {
+        sz = setCheckSize()
+    }
+
+    if (type === 'input-icon') {
+        pos = setIconPosition()
+    }
+
+    if (type === 'modal') {
+        w = setModalWidth()
     }
 
     return { w, h, sz, pos }

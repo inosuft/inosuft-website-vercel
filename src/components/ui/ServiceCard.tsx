@@ -8,9 +8,10 @@ interface IServiceCard {
     description: string,
     image?: string,
     isRelative?: boolean
+    isConsulting?: boolean
 }
 
-const ServiceCard: FC<IServiceCard> = ({ title, description, image, isRelative }) => {
+const ServiceCard: FC<IServiceCard> = ({ title, description, image, isRelative, isConsulting }) => {
     return (
         <>
             <Tilt3D className="h-full" glare maxTilt={10}>
@@ -27,7 +28,7 @@ const ServiceCard: FC<IServiceCard> = ({ title, description, image, isRelative }
                     </div>
 
                     <div
-                        className={`${isRelative ? 'left-1/2 mx-auto xl:w-[270px] w-[220px] -translate-x-1/2 xl:bottom[-4.5rem] -bottom-[10.8rem] md:w-[260px] md:bottom-[-11rem] lg:w-[272px] lg:bottom-[-11.25rem]' : '-bottom-0 xl:bottom-0 w-full'} absolute`}
+                        className={`${isRelative ? 'left-1/2 mx-auto xl:w-[270px] w-[220px] -translate-x-1/2 xl:bottom[-4.5rem] -bottom-[10.8rem] md:w-[260px] md:bottom-[-11rem] lg:w-[272px] lg:bottom-[-11.25rem]' : isConsulting ? '-bottom-0 xl:bottom-7 w-[300px] left-[calc(50%-150px)] mx-auto' : '-bottom-0 xl:bottom-0 w-full'} absolute`}
                         style={{ transform: 'translateZ(24px)' }}
                     >
                         <picture>

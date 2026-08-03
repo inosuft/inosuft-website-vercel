@@ -22,7 +22,7 @@ interface IImageTextDesc {
 const ImageTextDesc: FC<IImageTextDesc> = ({ gap, title, desc, image, imageBg }) => {
     return (
         <>
-            <div className="flex flex-col gap-y-4">
+            <div className="flex flex-col gap-y-8">
 
                 <div className={`flex items-center justify-center ${imageBg?.height ? imageBg.height : 'h-14'} ${imageBg?.width ? imageBg.width : 'w-14'} rounded-lg ${imageBg?.color ? imageBg?.color : 'bg-pab-700'}`}>
                     <img src={image?.src ?? ''} alt={image?.alt ?? ''} height={image?.height ?? 33} width={image?.width ?? 33} className={image?.className ?? ''}/>
@@ -30,7 +30,7 @@ const ImageTextDesc: FC<IImageTextDesc> = ({ gap, title, desc, image, imageBg })
 
                 <TitleText
                     text={title ? title : ''}
-                    fontWeight='hostgro-xbold'
+                    fontWeight='interxbold'
                     size={`text-[1.45rem] sm:text-[1.6rem] lg:text-[1.8rem]`}
                     className='text-color-white leading-tight'
                 />

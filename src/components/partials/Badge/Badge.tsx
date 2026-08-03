@@ -80,6 +80,11 @@ const Badge = (props: IBadge) => {
                 label = label + ` text-pak-850`
                 // style = { borderColor: '#F2CCEC' }
                 break;
+            case 'brown':
+                result = result + ` bg-[#D46B6C] border-[#A01E20]`;
+                label = label + ` text-white`
+                // style = { borderColor: '#F2CCEC' }
+                break;
             case 'default':
             case 'normal':
                 result = result + ` bg-pag-25 border-pag-100`;
